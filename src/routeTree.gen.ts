@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as StakeholdersRouteImport } from './routes/stakeholders'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as PlatformRouteImport } from './routes/platform'
 import { Route as PartnersRouteImport } from './routes/partners'
 import { Route as FranchiseRouteImport } from './routes/franchise'
@@ -18,6 +19,11 @@ import { Route as IndexRouteImport } from './routes/index'
 const StakeholdersRoute = StakeholdersRouteImport.update({
   id: '/stakeholders',
   path: '/stakeholders',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PlatformRoute = PlatformRouteImport.update({
@@ -46,6 +52,7 @@ export interface FileRoutesByFullPath {
   '/franchise': typeof FranchiseRoute
   '/partners': typeof PartnersRoute
   '/platform': typeof PlatformRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/stakeholders': typeof StakeholdersRoute
 }
 export interface FileRoutesByTo {
@@ -53,6 +60,7 @@ export interface FileRoutesByTo {
   '/franchise': typeof FranchiseRoute
   '/partners': typeof PartnersRoute
   '/platform': typeof PlatformRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/stakeholders': typeof StakeholdersRoute
 }
 export interface FileRoutesById {
@@ -61,19 +69,33 @@ export interface FileRoutesById {
   '/franchise': typeof FranchiseRoute
   '/partners': typeof PartnersRoute
   '/platform': typeof PlatformRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/stakeholders': typeof StakeholdersRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/franchise' | '/partners' | '/platform' | '/stakeholders'
+  fullPaths:
+    | '/'
+    | '/franchise'
+    | '/partners'
+    | '/platform'
+    | '/sitemap.xml'
+    | '/stakeholders'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/franchise' | '/partners' | '/platform' | '/stakeholders'
+  to:
+    | '/'
+    | '/franchise'
+    | '/partners'
+    | '/platform'
+    | '/sitemap.xml'
+    | '/stakeholders'
   id:
     | '__root__'
     | '/'
     | '/franchise'
     | '/partners'
     | '/platform'
+    | '/sitemap.xml'
     | '/stakeholders'
   fileRoutesById: FileRoutesById
 }
@@ -82,6 +104,7 @@ export interface RootRouteChildren {
   FranchiseRoute: typeof FranchiseRoute
   PartnersRoute: typeof PartnersRoute
   PlatformRoute: typeof PlatformRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   StakeholdersRoute: typeof StakeholdersRoute
 }
 
@@ -92,6 +115,13 @@ declare module '@tanstack/react-router' {
       path: '/stakeholders'
       fullPath: '/stakeholders'
       preLoaderRoute: typeof StakeholdersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/platform': {
@@ -130,8 +160,19 @@ const rootRouteChildren: RootRouteChildren = {
   FranchiseRoute: FranchiseRoute,
   PartnersRoute: PartnersRoute,
   PlatformRoute: PlatformRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   StakeholdersRoute: StakeholdersRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}
