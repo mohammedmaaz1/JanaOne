@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { Menu, X, ArrowRight, Sun, Moon } from "lucide-react";
 
 const nav = [
@@ -15,12 +15,18 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState("dark"); // Default is dark matching SSR render
   const [logoLoaded, setLogoLoaded] = useState(false);
+  const imgRef = useRef(null);
 
   useEffect(() => {
     try {
       const isLight = document.documentElement.classList.contains("light");
       setTheme(isLight ? "light" : "dark");
     } catch (e) {}
+
+    // Check if the image has already finished loading (e.g. from browser cache)
+    if (imgRef.current && imgRef.current.complete) {
+      setLogoLoaded(true);
+    }
   }, []);
 
   const toggleTheme = () => {
@@ -43,6 +49,7 @@ export function SiteHeader() {
         {/* Logo */}
         <Link to="/" className="flex items-center gap-3 group/logo">
           <img 
+            ref={imgRef}
             src="/logo.png" 
             alt="" 
             className={`h-8 w-auto object-contain transition-all duration-500 ease-out group-hover/logo:rotate-12 group-hover/logo:scale-110 ${logoLoaded ? "block" : "hidden"}`}

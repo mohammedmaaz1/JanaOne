@@ -1,8 +1,16 @@
 import { Link } from "@tanstack/react-router";
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 
 export function SiteFooter() {
   const [logoLoaded, setLogoLoaded] = useState(false);
+  const imgRef = useRef(null);
+
+  useEffect(() => {
+    // Check if the image has already finished loading (e.g. from browser cache)
+    if (imgRef.current && imgRef.current.complete) {
+      setLogoLoaded(true);
+    }
+  }, []);
 
   return (
     <footer className="border-t border-border bg-background py-16">
@@ -12,6 +20,7 @@ export function SiteFooter() {
           <div className="md:col-span-2">
             <Link to="/" className="flex items-center gap-3 group/logo mb-4 w-fit">
               <img 
+                ref={imgRef}
                 src="/logo.png" 
                 alt="" 
                 className={`h-8 w-auto object-contain transition-all duration-500 ease-out group-hover/logo:rotate-12 group-hover/logo:scale-110 ${logoLoaded ? "block" : "hidden"}`}
