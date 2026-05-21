@@ -1,68 +1,53 @@
 import { Link } from "@tanstack/react-router";
 
-const ecosystem = ["JMobility", "JHome", "JHealth", "JGov", "JInsurance", "JWork", "JTravel", "JCommerce", "JLegal", "JSocial"];
-const pages = [
-  { to: "/platform", label: "Jana AI Platform" },
-  { to: "/partners", label: "Partners" },
-  { to: "/franchise", label: "Franchise" },
-  { to: "/stakeholders", label: "Stakeholders" },
-];
-
 export function SiteFooter() {
   return (
-    <footer className="border-t border-border bg-surface">
-      <div className="container-x py-16">
-        <div className="grid gap-12 lg:grid-cols-12">
-          <div className="lg:col-span-5">
-            <div className="flex items-center gap-2">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-accent-gradient">
-                <span className="font-display text-base font-bold text-primary-foreground">J</span>
-              </div>
-              <span className="font-display text-xl font-semibold text-ink">JanaOne</span>
-            </div>
-            <p className="mt-4 max-w-sm text-sm text-ink-soft">
-              The Community AI Platform for Everyday Life.
-            </p>
-            <p className="mt-8 text-sm font-medium text-ink">Jana AI Platforms Inc.</p>
-            <p className="mt-1 text-sm text-ink-soft">
-              <a className="hover:text-ink" href="mailto:info@janaone.com">info@janaone.com</a>
-            </p>
-            <p className="text-sm text-ink-soft">
-              <a className="hover:text-ink" href="tel:+18453308448">+1 (845) 330-8448</a>
+    <footer className="border-t border-border bg-background py-16">
+      <div className="container-x">
+        <div className="grid gap-12 sm:grid-cols-2 md:grid-cols-5 lg:gap-16">
+          {/* Brand Column */}
+          <div className="md:col-span-2">
+            <span className="font-display text-2xl font-bold tracking-tight text-foreground">
+              Jana<span className="text-primary">One</span>
+            </span>
+            <p className="mt-4 text-xs font-semibold uppercase tracking-widest text-ink-soft">
+              Connected Communities.
             </p>
           </div>
 
-          <div className="lg:col-span-4">
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-ink-soft">Ecosystem</h4>
-            <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-2">
-              {ecosystem.map((e) => (
-                <li key={e} className="text-sm text-ink-soft transition-colors hover:text-ink">
-                  {e}
-                </li>
-              ))}
+          {/* Column 1 */}
+          <div>
+            <ul className="space-y-3 text-xs font-bold tracking-wider text-ink-soft">
+              <li className="hover:text-foreground cursor-pointer transition-colors">JMOBILITY</li>
+              <li className="hover:text-foreground cursor-pointer transition-colors">JHOME</li>
+              <li className="hover:text-foreground cursor-pointer transition-colors">JHEALTH</li>
+              <li className="hover:text-foreground cursor-pointer transition-colors">JGOV</li>
             </ul>
           </div>
 
-          <div className="lg:col-span-3">
-            <h4 className="text-xs font-semibold uppercase tracking-wider text-ink-soft">Company</h4>
-            <ul className="mt-4 space-y-2">
-              {pages.map((p) => (
-                <li key={p.to}>
-                  <Link to={p.to} className="text-sm text-ink-soft hover:text-ink">
-                    {p.label}
-                  </Link>
-                </li>
-              ))}
+          {/* Column 2 */}
+          <div>
+            <ul className="space-y-3 text-xs font-bold tracking-wider text-ink-soft">
+              <li className="hover:text-foreground cursor-pointer transition-colors">JINSURANCE</li>
+              <li className="hover:text-foreground cursor-pointer transition-colors">JWORK</li>
+              <li className="hover:text-foreground cursor-pointer transition-colors">JTRAVEL</li>
+            </ul>
+          </div>
+
+          {/* Column 3 */}
+          <div>
+            <ul className="space-y-3 text-xs font-bold tracking-wider text-ink-soft">
+              <li className="hover:text-foreground cursor-pointer transition-colors">JCOMMERCE</li>
+              <li className="hover:text-foreground cursor-pointer transition-colors">JLEGAL</li>
+              <li className="hover:text-foreground cursor-pointer transition-colors">JSOCIAL</li>
             </ul>
           </div>
         </div>
 
-        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-border pt-8 md:flex-row md:items-center">
-          <p className="text-sm text-ink-soft">
-            © {new Date().getFullYear()} Jana AI Platforms Inc. All rights reserved.
-          </p>
-          <p className="text-sm font-medium text-ink">
-            Connected Communities. AI-Powered Everyday Life.
+        {/* Bottom copyright */}
+        <div className="mt-16 border-t border-border/40 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-[10px] font-semibold tracking-wider text-ink-soft">
+            © 2024 Jana AI Platforms Inc. Connected Communities.
           </p>
         </div>
       </div>
