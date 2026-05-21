@@ -1,9 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import { useState } from "react";
-import { Menu, X, ArrowRight } from "lucide-react";
+import { useState, useEffect } from "react";
+import { Menu, X, ArrowRight, Sun, Moon } from "lucide-react";
 
 const nav = [
   { to: "/", label: "ECOSYSTEM" },
+  { to: "/sectors", label: "SECTORS" },
+  { to: "/platform", label: "PLATFORM" },
   { to: "/partners", label: "PARTNERS" },
   { to: "/franchise", label: "FRANCHISE" },
   { to: "/stakeholders", label: "STAKEHOLDERS" },
@@ -11,13 +13,44 @@ const nav = [
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [theme, setTheme] = useState("dark"); // Default is dark matching SSR render
+  const [logoLoaded, setLogoLoaded] = useState(false);
+
+  useEffect(() => {
+    try {
+      const isLight = document.documentElement.classList.contains("light");
+      setTheme(isLight ? "light" : "dark");
+    } catch (e) {}
+  }, []);
+
+  const toggleTheme = () => {
+    const nextTheme = theme === "dark" ? "light" : "dark";
+    const root = document.documentElement;
+    if (nextTheme === "light") {
+      root.classList.add("light");
+      root.classList.remove("dark");
+    } else {
+      root.classList.add("dark");
+      root.classList.remove("light");
+    }
+    localStorage.setItem("theme", nextTheme);
+    setTheme(nextTheme);
+  };
+
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-xl">
       <div className="container-x flex h-20 items-center justify-between">
         {/* Logo */}
-        <Link to="/" className="flex items-center gap-2">
-          <span className="font-display text-2xl font-bold tracking-tight text-foreground hover:opacity-90">
-            Jana<span className="text-primary">One</span>
+        <Link to="/" className="flex items-center gap-3 group/logo">
+          <img 
+            src="/logo.png" 
+            alt="" 
+            className={`h-8 w-auto object-contain transition-all duration-500 ease-out group-hover/logo:rotate-12 group-hover/logo:scale-110 ${logoLoaded ? "block" : "hidden"}`}
+            onLoad={() => setLogoLoaded(true)}
+            onError={() => setLogoLoaded(false)}
+          />
+          <span className="font-display text-2xl font-bold tracking-tight text-foreground transition-colors duration-300 group-hover/logo:text-primary">
+            Jana<span className="text-primary group-hover/logo:text-foreground transition-colors duration-300">One</span>
           </span>
         </Link>
 
@@ -38,8 +71,20 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        {/* Right CTA Button */}
+        {/* Right CTA Button & Theme Toggle */}
         <div className="hidden lg:flex items-center gap-4">
+          <button
+            onClick={toggleTheme}
+            aria-label="Toggle theme"
+            className="flex h-10 w-10 items-center justify-center rounded-full border border-border bg-surface/40 hover:bg-surface/80 text-ink-soft hover:text-foreground transition-all duration-300 cursor-pointer"
+          >
+            {theme === "dark" ? (
+              <Sun className="h-5 w-5 text-primary" />
+            ) : (
+              <Moon className="h-5 w-5 text-primary" />
+            )}
+          </button>
+
           <Link
             to="/"
             hash="early-access"
@@ -76,6 +121,28 @@ export function SiteHeader() {
                 {n.label}
               </Link>
             ))}
+
+            <div className="mt-4 flex items-center justify-between border-t border-border pt-4 px-4">
+              <span className="text-sm font-semibold tracking-wider text-ink-soft">Theme</span>
+              <button
+                onClick={toggleTheme}
+                aria-label="Toggle theme"
+                className="flex h-10 px-4 items-center gap-2 rounded-xl border border-border bg-surface text-foreground transition-all hover:bg-surface hover:text-primary text-xs font-bold uppercase tracking-wider cursor-pointer"
+              >
+                {theme === "dark" ? (
+                  <>
+                    <Sun className="h-4 w-4 text-primary" />
+                    Light Mode
+                  </>
+                ) : (
+                  <>
+                    <Moon className="h-4 w-4 text-primary" />
+                    Dark Mode
+                  </>
+                )}
+              </button>
+            </div>
+
             <Link
               to="/"
               hash="early-access"
