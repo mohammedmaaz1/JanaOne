@@ -51,15 +51,12 @@ export function SiteHeader() {
         <Link to="/" className="flex items-center gap-3 group/logo">
           <img 
             ref={imgRef}
-            src="/logo.png" 
-            alt="" 
-            className={`h-8 w-auto object-contain transition-all duration-500 ease-out group-hover/logo:rotate-12 group-hover/logo:scale-110 ${logoLoaded ? "block" : "hidden"}`}
+            src="/logo.png?v=2" 
+            alt="JanaOne Logo" 
+            className={`h-16 md:h-20 w-auto object-contain transition-transform duration-500 ease-out group-hover/logo:scale-105 ${logoLoaded ? "block" : "hidden"}`}
             onLoad={() => setLogoLoaded(true)}
             onError={() => setLogoLoaded(false)}
           />
-          <span className="font-display text-2xl font-bold tracking-tight text-foreground transition-colors duration-300 group-hover/logo:text-primary">
-            Jana<span className="text-primary group-hover/logo:text-foreground transition-colors duration-300">One</span>
-          </span>
         </Link>
 
         {/* Center Navigation */}

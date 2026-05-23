@@ -112,7 +112,7 @@ function HomePage() {
             <div className="absolute inset-0 bg-primary/5 blur-[80px] rounded-full pointer-events-none" />
             <div className="relative rounded-3xl overflow-hidden border border-border bg-[#111215]/60 shadow-elevated p-2 group">
               <img
-                src="/media__1779390848859.png"
+                src="/image0.jpeg"
                 alt="JanaOne Platform Mockup"
                 className="rounded-2xl border border-border/40 w-full max-w-[500px] h-auto object-contain transition-transform duration-700 ease-out group-hover:scale-102"
               />
@@ -280,7 +280,7 @@ function HomePage() {
             <div className="absolute inset-0 bg-primary/5 blur-[80px] rounded-full pointer-events-none" />
             <div className="relative rounded-3xl overflow-hidden border border-border bg-[#111215]/60 shadow-elevated p-2 group">
               <img
-                src="/media__1779390967901.png"
+                src="/image1.jpeg"
                 alt="People-First AI Workflow Model"
                 className="rounded-2xl border border-border/40 w-full max-w-[500px] h-auto object-contain transition-transform duration-700 ease-out group-hover:scale-102"
               />
