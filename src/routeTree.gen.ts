@@ -13,6 +13,7 @@ import { Route as StakeholdersRouteImport } from './routes/stakeholders'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SectorsRouteImport } from './routes/sectors'
 import { Route as PlatformRouteImport } from './routes/platform'
+import { Route as PeopleFirstAiRouteImport } from './routes/people-first-ai'
 import { Route as PartnersRouteImport } from './routes/partners'
 import { Route as FranchiseRouteImport } from './routes/franchise'
 import { Route as IndexRouteImport } from './routes/index'
@@ -37,6 +38,11 @@ const PlatformRoute = PlatformRouteImport.update({
   path: '/platform',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PeopleFirstAiRoute = PeopleFirstAiRouteImport.update({
+  id: '/people-first-ai',
+  path: '/people-first-ai',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PartnersRoute = PartnersRouteImport.update({
   id: '/partners',
   path: '/partners',
@@ -57,6 +63,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/franchise': typeof FranchiseRoute
   '/partners': typeof PartnersRoute
+  '/people-first-ai': typeof PeopleFirstAiRoute
   '/platform': typeof PlatformRoute
   '/sectors': typeof SectorsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -66,6 +73,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/franchise': typeof FranchiseRoute
   '/partners': typeof PartnersRoute
+  '/people-first-ai': typeof PeopleFirstAiRoute
   '/platform': typeof PlatformRoute
   '/sectors': typeof SectorsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -76,6 +84,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/franchise': typeof FranchiseRoute
   '/partners': typeof PartnersRoute
+  '/people-first-ai': typeof PeopleFirstAiRoute
   '/platform': typeof PlatformRoute
   '/sectors': typeof SectorsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -87,6 +96,7 @@ export interface FileRouteTypes {
     | '/'
     | '/franchise'
     | '/partners'
+    | '/people-first-ai'
     | '/platform'
     | '/sectors'
     | '/sitemap.xml'
@@ -96,6 +106,7 @@ export interface FileRouteTypes {
     | '/'
     | '/franchise'
     | '/partners'
+    | '/people-first-ai'
     | '/platform'
     | '/sectors'
     | '/sitemap.xml'
@@ -105,6 +116,7 @@ export interface FileRouteTypes {
     | '/'
     | '/franchise'
     | '/partners'
+    | '/people-first-ai'
     | '/platform'
     | '/sectors'
     | '/sitemap.xml'
@@ -115,6 +127,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   FranchiseRoute: typeof FranchiseRoute
   PartnersRoute: typeof PartnersRoute
+  PeopleFirstAiRoute: typeof PeopleFirstAiRoute
   PlatformRoute: typeof PlatformRoute
   SectorsRoute: typeof SectorsRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -151,6 +164,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PlatformRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/people-first-ai': {
+      id: '/people-first-ai'
+      path: '/people-first-ai'
+      fullPath: '/people-first-ai'
+      preLoaderRoute: typeof PeopleFirstAiRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/partners': {
       id: '/partners'
       path: '/partners'
@@ -179,6 +199,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   FranchiseRoute: FranchiseRoute,
   PartnersRoute: PartnersRoute,
+  PeopleFirstAiRoute: PeopleFirstAiRoute,
   PlatformRoute: PlatformRoute,
   SectorsRoute: SectorsRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,

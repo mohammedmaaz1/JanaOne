@@ -3,7 +3,8 @@ import { useState, useEffect, useRef } from "react";
 import { Menu, X, ArrowRight, Sun, Moon } from "lucide-react";
 
 const nav = [
-  { to: "/", label: "ECOSYSTEM" },
+  { to: "/", label: "HOME" },
+  { to: "/people-first-ai", label: "PEOPLE-FIRST AI" },
   { to: "/sectors", label: "SECTORS" },
   { to: "/platform", label: "PLATFORM" },
   { to: "/partners", label: "PARTNERS" },
@@ -62,7 +63,7 @@ export function SiteHeader() {
         </Link>
 
         {/* Center Navigation */}
-        <nav className="hidden items-center gap-10 lg:flex h-full">
+        <nav className="hidden items-center gap-6 xl:gap-8 lg:flex h-full">
           {nav.map((n) => (
             <Link
               key={n.to}

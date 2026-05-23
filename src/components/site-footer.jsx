@@ -87,6 +87,11 @@ export function SiteFooter() {
           <div>
             <ul className="space-y-3 text-xs font-bold tracking-wider text-ink-soft">
               <li>
+                <Link to="/people-first-ai" className="hover:text-foreground cursor-pointer transition-colors">
+                  PEOPLE-FIRST AI
+                </Link>
+              </li>
+              <li>
                 <Link to="/platform" className="hover:text-foreground cursor-pointer transition-colors">
                   JANA AI PLATFORM
                 </Link>
