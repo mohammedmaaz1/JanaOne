@@ -20,9 +20,7 @@ export default defineConfig({
     }),
     react({
       babel: {
-        plugins: [
-          ["@babel/plugin-transform-typescript", { isTSX: true }],
-        ],
+        plugins: [["@babel/plugin-transform-typescript", { isTSX: true }]],
       },
     }),
   ],
