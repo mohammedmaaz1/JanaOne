@@ -23,19 +23,19 @@ export function SiteFooter() {
                 ref={imgRef}
                 src="/logo.png?v=2" 
                 alt="JanaOne Logo" 
-                className={`h-16 md:h-20 w-auto object-contain transition-transform duration-500 ease-out group-hover/logo:scale-105 ${logoLoaded ? "block" : "hidden"}`}
+                className={`h-22 md:h-26 w-auto object-contain transition-transform duration-500 ease-out group-hover/logo:scale-105 ${logoLoaded ? "block" : "hidden"}`}
                 onLoad={() => setLogoLoaded(true)}
                 onError={() => setLogoLoaded(false)}
               />
             </Link>
-            <p className="text-xs font-semibold uppercase tracking-widest text-ink-soft">
+            <p className="text-sm font-semibold uppercase tracking-widest text-ink-soft">
               Connected Communities.
             </p>
           </div>
 
           {/* Column 1 */}
           <div>
-            <ul className="space-y-3 text-xs font-bold tracking-wider text-ink-soft">
+            <ul className="space-y-3 text-sm font-bold tracking-wider text-ink-soft">
               <li>
                 <Link to="/sectors" hash="jmobility" className="hover:text-foreground cursor-pointer transition-colors">
                   JMOBILITY
@@ -61,10 +61,15 @@ export function SiteFooter() {
 
           {/* Column 2 */}
           <div>
-            <ul className="space-y-3 text-xs font-bold tracking-wider text-ink-soft">
+            <ul className="space-y-3 text-sm font-bold tracking-wider text-ink-soft">
               <li>
                 <Link to="/jwork" className="hover:text-foreground cursor-pointer transition-colors">
                   JWORK
+                </Link>
+              </li>
+              <li>
+                <Link to="/about" className="hover:text-foreground cursor-pointer transition-colors">
+                  ABOUT US
                 </Link>
               </li>
               <li>
@@ -82,7 +87,7 @@ export function SiteFooter() {
 
           {/* Column 3 */}
           <div>
-            <ul className="space-y-3 text-xs font-bold tracking-wider text-ink-soft">
+            <ul className="space-y-3 text-sm font-bold tracking-wider text-ink-soft">
               <li>
                 <Link to="/people-first-ai" className="hover:text-foreground cursor-pointer transition-colors">
                   PEOPLE-FIRST AI
@@ -109,7 +114,7 @@ export function SiteFooter() {
 
         {/* Bottom copyright */}
         <div className="mt-16 border-t border-border/40 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-[10px] font-semibold tracking-wider text-ink-soft">
+          <p className="text-sm font-semibold tracking-wider text-ink-soft">
             © 2024 Jana AI Platforms Inc. Connected Communities.
           </p>
         </div>

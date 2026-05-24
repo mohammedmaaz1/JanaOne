@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { PageShell } from "@/components/page-shell";
 import {
   Brain,
   BriefcaseBusiness,
@@ -65,7 +66,7 @@ const benefits = [
 
 function JWorkSubpage() {
   return (
-    <div className="flex flex-col min-h-screen">
+    <PageShell>
       {/* Hero Section */}
       <section className="relative pt-32 pb-24 lg:pt-40 lg:pb-32 overflow-hidden">
         <div className="absolute inset-0 grid-bg opacity-30" />
@@ -85,9 +86,9 @@ function JWorkSubpage() {
               </p>
               
               <div className="flex flex-wrap gap-3 mb-10">
-                <span className="rounded-xl bg-card border border-border px-4 py-2 text-sm font-semibold text-foreground">Own the AI.</span>
-                <span className="rounded-xl bg-card border border-border px-4 py-2 text-sm font-semibold text-foreground">Secure Your Future.</span>
-                <span className="rounded-xl bg-card border border-border px-4 py-2 text-sm font-semibold text-foreground">Work Less. Earn More.</span>
+                <span className="rounded-xl bg-card border border-border px-4 py-2 text-base font-semibold text-foreground">Own the AI.</span>
+                <span className="rounded-xl bg-card border border-border px-4 py-2 text-base font-semibold text-foreground">Secure Your Future.</span>
+                <span className="rounded-xl bg-card border border-border px-4 py-2 text-base font-semibold text-foreground">Work Less. Earn More.</span>
               </div>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -123,7 +124,7 @@ function JWorkSubpage() {
             <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl mb-6">
               A job alone is no longer enough.
             </h2>
-            <p className="text-lg text-ink-soft leading-relaxed">
+            <p className="text-xl text-ink-soft leading-relaxed">
               AI-first companies are automating repetitive work, reducing full-time employment, and pushing more people into unstable gig work. Youth and professionals need more than training. They need ownership, income security, and a new career model for the AI era.
             </p>
           </div>
@@ -138,8 +139,8 @@ function JWorkSubpage() {
                 <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-primary">
                   <Icon className="h-7 w-7" />
                 </div>
-                <h3 className="text-xl font-bold text-foreground mb-4">{title}</h3>
-                <p className="text-ink-soft leading-relaxed">{text}</p>
+                <h3 className="text-2xl font-bold text-foreground mb-4 font-display">{title}</h3>
+                <p className="text-base text-ink-soft leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
@@ -157,7 +158,7 @@ function JWorkSubpage() {
               <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl mb-6">
                 Two incomes for every workforce member.
               </h2>
-              <p className="text-lg text-ink-soft leading-relaxed">
+              <p className="text-xl text-ink-soft leading-relaxed">
                 JWork helps people move from job dependency to workforce ownership. Members earn from the work they perform and from the AI-powered cooperative ecosystem they help build.
               </p>
             </div>
@@ -167,9 +168,9 @@ function JWorkSubpage() {
                   <div className="p-3 bg-primary/10 text-primary rounded-xl">
                     <BriefcaseBusiness className="h-6 w-6" />
                   </div>
-                  <h3 className="text-2xl font-bold text-foreground">Service Income</h3>
+                  <h3 className="text-2xl font-bold text-foreground font-display">Service Income</h3>
                 </div>
-                <p className="text-ink-soft leading-relaxed">Earn from projects, placements, contracts, consulting, gig work, and sector services coordinated by Jana AI.</p>
+                <p className="text-base text-ink-soft leading-relaxed">Earn from projects, placements, contracts, consulting, gig work, and sector services coordinated by Jana AI.</p>
               </div>
               <div className="rounded-3xl bg-background border border-border p-8 shadow-soft relative overflow-hidden group">
                 <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-transparent pointer-events-none transition-opacity opacity-0 group-hover:opacity-100" />
@@ -177,9 +178,9 @@ function JWorkSubpage() {
                   <div className="p-3 bg-primary/10 text-primary rounded-xl">
                     <Network className="h-6 w-6" />
                   </div>
-                  <h3 className="text-2xl font-bold text-foreground">Ownership Income</h3>
+                  <h3 className="text-2xl font-bold text-foreground font-display">Ownership Income</h3>
                 </div>
-                <p className="text-ink-soft leading-relaxed relative z-10">Earn from cooperative shareholding, AI infrastructure, platform revenue, productivity gains, and sector ecosystem growth.</p>
+                <p className="text-base text-ink-soft leading-relaxed relative z-10">Earn from cooperative shareholding, AI infrastructure, platform revenue, productivity gains, and sector ecosystem growth.</p>
               </div>
             </div>
           </div>
@@ -191,22 +192,22 @@ function JWorkSubpage() {
         <div className="container-x">
           <div className="grid gap-16 lg:grid-cols-[1fr_1.2fr] items-center">
             <div className="rounded-3xl bg-card border border-border p-10 shadow-elevated">
-              <p className="text-sm font-bold uppercase tracking-widest text-primary mb-4">Sector Sustainability Principle</p>
+              <p className="text-sm font-bold uppercase tracking-widest text-primary mb-4 font-display">Sector Sustainability Principle</p>
               <h2 className="text-3xl font-bold text-foreground mb-6">Every sector should support its share of the workforce.</h2>
-              <p className="text-ink-soft leading-relaxed">
+              <p className="text-base text-ink-soft leading-relaxed">
                 If healthcare contributes 5% of the economy, it should sustainably support approximately 5% of the workforce. JWork organizes sector cooperatives so the value created in each sector circulates back to workers and professionals.
               </p>
             </div>
             <div>
               <h3 className="font-display text-3xl font-bold text-foreground mb-6">From extraction to participation.</h3>
-              <p className="text-lg text-ink-soft leading-relaxed mb-10">
+              <p className="text-xl text-ink-soft leading-relaxed mb-10">
                 Today, many sectors generate enormous value, but workers only receive wages while ownership benefits flow upward. JWork changes this through AI-powered cooperative economies where workers share productivity gains, receive dividends, and build long-term security.
               </p>
               <div className="grid gap-4 sm:grid-cols-2">
                 {benefits.map((benefit) => (
                   <div key={benefit} className="flex gap-4 p-4 rounded-2xl bg-card border border-border shadow-sm">
                     <CheckCircle2 className="h-6 w-6 shrink-0 text-primary mt-0.5" />
-                    <span className="text-sm font-medium text-foreground">{benefit}</span>
+                    <span className="text-base font-medium text-foreground">{benefit}</span>
                   </div>
                 ))}
               </div>
@@ -233,8 +234,8 @@ function JWorkSubpage() {
                 <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-primary-foreground font-bold text-xl shadow-lg">
                   {index + 1}
                 </div>
-                <h3 className="text-2xl font-bold text-foreground mb-3">{step.title}</h3>
-                <p className="text-sm leading-relaxed text-ink-soft">{step.text}</p>
+                <h3 className="text-2xl font-bold text-foreground mb-3 font-display">{step.title}</h3>
+                <p className="text-base leading-relaxed text-ink-soft">{step.text}</p>
               </div>
             ))}
           </div>
@@ -248,7 +249,7 @@ function JWorkSubpage() {
             <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl mb-6">
               The professionals who power the AI economy.
             </h2>
-            <p className="text-lg text-ink-soft">JWork is built upon three foundational professional pillars.</p>
+            <p className="text-xl text-ink-soft">JWork is built upon three foundational professional pillars.</p>
           </div>
 
           <div className="grid gap-8 md:grid-cols-3">
@@ -261,8 +262,8 @@ function JWorkSubpage() {
                 <div className="mb-6 inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10 text-primary group-hover:scale-110 transition-transform">
                   <Icon className="h-7 w-7" />
                 </div>
-                <h3 className="text-2xl font-bold text-foreground mb-4">{title} Professionals</h3>
-                <p className="text-ink-soft leading-relaxed">{text}</p>
+                <h3 className="text-2xl font-bold text-foreground mb-4 font-display">{title} Professionals</h3>
+                <p className="text-base text-ink-soft leading-relaxed">{text}</p>
               </div>
             ))}
           </div>
@@ -274,14 +275,14 @@ function JWorkSubpage() {
         <div className="container-x">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
             <div className="max-w-2xl">
-              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2 text-sm text-primary">
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-2 text-sm text-primary font-display">
                 Sector Networks
               </div>
               <h2 className="font-display text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl">
                 Built for every sector of work.
               </h2>
             </div>
-            <p className="text-lg text-ink-soft max-w-xl">
+            <p className="text-xl text-ink-soft max-w-xl">
               JWork can organize workers, professionals, and service providers across all major economic sectors into AI-powered cooperative ecosystems.
             </p>
           </div>
@@ -292,8 +293,8 @@ function JWorkSubpage() {
                 <div className="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-background border border-border text-foreground transition-colors group-hover:bg-primary group-hover:text-primary-foreground group-hover:border-primary">
                   <Icon className="h-6 w-6" />
                 </div>
-                <h3 className="text-xl font-bold text-foreground mb-3">{name}</h3>
-                <p className="text-sm text-ink-soft leading-relaxed">
+                <h3 className="text-2xl font-bold text-foreground mb-3 font-display">{name}</h3>
+                <p className="text-base text-ink-soft leading-relaxed">
                   AI-powered workforce coordination, cooperative ownership, and service income opportunities.
                 </p>
               </div>
@@ -311,7 +312,7 @@ function JWorkSubpage() {
               <h2 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-foreground mb-8">
                 The future of work should belong to the workforce.
               </h2>
-              <p className="text-xl text-ink-soft mb-12">
+              <p className="text-2xl text-ink-soft mb-12">
                 Join JWork and become part of a People-First AI economy where workers own the technology, share prosperity, and build secure futures together.
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-4">
@@ -326,6 +327,6 @@ function JWorkSubpage() {
           </div>
         </div>
       </section>
-    </div>
+    </PageShell>
   );
 }

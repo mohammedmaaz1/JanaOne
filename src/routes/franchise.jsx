@@ -28,7 +28,7 @@ function FranchisePage() {
         <div className="container-x relative">
           <div className="max-w-4xl">
             {/* Active pulse tag */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary shadow-glow mb-8">
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-primary shadow-glow mb-8 font-display">
               <span className="h-2 w-2 rounded-full bg-[#08d6d6] shadow-glow animate-pulse" />
               Community Infrastructure for the AI Era
             </div>
@@ -50,7 +50,7 @@ function FranchisePage() {
               <Link
                 to="/"
                 hash="early-access"
-                className="inline-flex items-center gap-2 rounded-full bg-primary px-8 py-4 text-sm font-bold uppercase tracking-wider text-primary-foreground shadow-glow transition-transform hover:-translate-y-0.5 hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-full bg-primary px-8 py-4 text-sm font-bold uppercase tracking-wider text-primary-foreground shadow-glow transition-transform hover:-translate-y-0.5 hover:opacity-90 animate-fade-in"
               >
                 Apply to Become a JanaOne Franchise Partner <ArrowRight className="h-4 w-4" />
               </Link>
@@ -64,16 +64,16 @@ function FranchisePage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-start">
             <div className="lg:col-span-5">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Platform Hub</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Platform Hub</span>
               <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-foreground md:text-4xl">
                 What Is a JanaOne Franchise?
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 A JanaOne franchise operates community-scale physical and digital networks, coordinating services to streamline local living.
               </p>
               
               <div className="mt-6 p-6 rounded-2xl border border-border bg-[#111215]/60 backdrop-blur">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-3">A JanaOne franchise operates:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-3 font-display">A JanaOne franchise operates:</p>
                 <ul className="space-y-3">
                   {[
                     "a local JanaOne Center",
@@ -82,7 +82,7 @@ function FranchisePage() {
                     "local service professional networks",
                     "member programs and subscriptions"
                   ].map((item, idx) => (
-                    <li key={idx} className="flex items-start gap-2.5 text-sm text-foreground">
+                    <li key={idx} className="flex items-start gap-2.5 text-base text-foreground">
                       <CheckCircle2 className="h-4 w-4 text-[#08d6d6] shrink-0 mt-0.5" />
                       <span>{item}</span>
                     </li>
@@ -92,7 +92,7 @@ function FranchisePage() {
             </div>
 
             <div className="lg:col-span-7">
-              <p className="text-xs font-bold uppercase tracking-widest text-ink-soft mb-6">The platform combines:</p>
+              <p className="text-sm font-bold uppercase tracking-widest text-ink-soft mb-6 font-display">The platform combines:</p>
               <div className="grid gap-6">
                 {[
                   {
@@ -118,8 +118,8 @@ function FranchisePage() {
                         <Icon className="h-5 w-5" />
                       </div>
                       <div>
-                        <h4 className="text-base font-bold text-foreground">{item.title}</h4>
-                        <p className="mt-1 text-sm leading-relaxed text-ink-soft">{item.desc}</p>
+                        <h4 className="text-lg font-bold text-foreground font-display">{item.title}</h4>
+                        <p className="mt-1 text-base leading-relaxed text-ink-soft">{item.desc}</p>
                       </div>
                     </div>
                   );
@@ -134,7 +134,7 @@ function FranchisePage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Multi-Sector Operations</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Multi-Sector Operations</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               What Can the Franchise Organize?
             </h2>
@@ -180,8 +180,8 @@ function FranchisePage() {
                     <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-surface border border-border text-primary group-hover:shadow-glow transition-all">
                       <Icon className="h-5 w-5" />
                     </div>
-                    <h3 className="mt-6 text-xl font-bold text-foreground">{item.brand}</h3>
-                    <p className="mt-3 text-sm leading-relaxed text-ink-soft">{item.desc}</p>
+                    <h3 className="mt-6 text-xl font-bold text-foreground font-display">{item.brand}</h3>
+                    <p className="mt-3 text-base leading-relaxed text-ink-soft">{item.desc}</p>
                   </div>
                 </div>
               );
@@ -195,7 +195,7 @@ function FranchisePage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">The Challenge</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">The Challenge</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 Why JanaOne?
               </h2>
@@ -206,7 +206,7 @@ function FranchisePage() {
                 <div className="absolute top-0 right-0 p-4 opacity-5">
                   <HelpIcon className="h-24 w-24" />
                 </div>
-                <p className="text-xs font-bold uppercase tracking-wider text-ink-soft mb-4">People manage:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-ink-soft mb-4 font-display">People manage:</p>
                 <div className="grid gap-3 sm:grid-cols-2">
                   {[
                     "multiple apps",
@@ -216,7 +216,7 @@ function FranchisePage() {
                     "rising costs",
                     "unreliable support"
                   ].map((p, idx) => (
-                    <div key={idx} className="flex items-center gap-2 text-sm text-foreground">
+                    <div key={idx} className="flex items-center gap-2 text-base text-foreground">
                       <span className="h-1.5 w-1.5 rounded-full bg-red-400 shrink-0" />
                       <span>{p}</span>
                     </div>
@@ -228,7 +228,7 @@ function FranchisePage() {
               <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 border border-primary/20 text-[#08d6d6] shadow-glow mb-6">
                 <Sparkles className="h-6 w-6" />
               </div>
-              <h3 className="text-2xl font-bold text-foreground">A Connected Local Ecosystem</h3>
+              <h3 className="text-2xl font-bold text-foreground font-display">A Connected Local Ecosystem</h3>
               <p className="mt-4 text-lg leading-relaxed text-[#08d6d6]">
                 JanaOne organizes these services into one connected local ecosystem.
               </p>
@@ -242,25 +242,25 @@ function FranchisePage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6 lg:order-2">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Intelligence Layer</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Intelligence Layer</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 Powered by Jana AI
               </h2>
-              <p className="mt-2 text-lg text-primary font-medium">
+              <p className="mt-2 text-lg text-primary font-medium font-display">
                 The Intelligence Behind the Ecosystem
               </p>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 Jana AI drives the operational logic behind the physical community footprint, automating workflow dispatching and resource allocation.
               </p>
               
               <div className="mt-8 border-t border-border/40 pt-6">
-                <h4 className="text-lg font-bold text-foreground mb-4">Less chaos. Better coordination. Stronger communities.</h4>
+                <h4 className="text-lg font-bold text-foreground mb-4 font-display">Less chaos. Better coordination. Stronger communities.</h4>
               </div>
             </div>
 
             <div className="lg:col-span-6 lg:order-1">
               <div className="p-6 rounded-3xl border border-border bg-[#111215]/80">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-4">Jana AI helps coordinate:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-4 font-display">Jana AI helps coordinate:</p>
                 <div className="grid gap-3 sm:grid-cols-2">
                   {[
                     "service requests",
@@ -273,7 +273,7 @@ function FranchisePage() {
                     "follow-up",
                     "real-time operations"
                   ].map((p, idx) => (
-                    <div key={idx} className="flex items-center gap-2.5 text-sm text-foreground">
+                    <div key={idx} className="flex items-center gap-2.5 text-base text-foreground">
                       <span className="h-1.5 w-1.5 rounded-full bg-[#08d6d6] shadow-glow" />
                       <span>{p}</span>
                     </div>
@@ -290,24 +290,24 @@ function FranchisePage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-7">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Physical Hub</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Physical Hub</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 The JanaOne Center
               </h2>
-              <p className="mt-2 text-lg text-primary font-medium">
+              <p className="mt-2 text-lg text-primary font-medium font-display">
                 A Local Community Operations Hub
               </p>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 The JanaOne Center becomes the physical coordination point for local services. Depending on the city and programs, it may support various operational domains.
               </p>
-              <p className="mt-6 text-sm leading-relaxed text-[#08d6d6] border-l-2 border-[#08d6d6] pl-4">
+              <p className="mt-6 text-base leading-relaxed text-[#08d6d6] border-l-2 border-[#08d6d6] pl-4">
                 The center creates trust, visibility, and local operational coordination.
               </p>
             </div>
 
             <div className="lg:col-span-5">
               <div className="p-6 rounded-3xl border border-border bg-[#111215]/60 backdrop-blur">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-4">It may support:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-4 font-display">It may support:</p>
                 <ul className="space-y-3">
                   {[
                     "mobility coordination",
@@ -319,7 +319,7 @@ function FranchisePage() {
                     "delivery coordination",
                     "service professional support"
                   ].map((item, idx) => (
-                    <li key={idx} className="flex items-center gap-2 text-sm text-foreground">
+                    <li key={idx} className="flex items-center gap-2 text-base text-foreground">
                       <span className="h-1 w-1 rounded-full bg-primary" />
                       <span>{item}</span>
                     </li>
@@ -335,7 +335,7 @@ function FranchisePage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Ecosystem Network</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Ecosystem Network</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               Who Should Partner?
             </h2>
@@ -345,7 +345,7 @@ function FranchisePage() {
           </div>
 
           <div className="mt-12 p-8 rounded-3xl border border-border bg-[#111215]/60 relative">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-6">JanaOne is ideal for:</p>
+            <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-6 font-display">JanaOne is ideal for:</p>
             <div className="grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
               {[
                 "local entrepreneurs",
@@ -357,7 +357,7 @@ function FranchisePage() {
                 "cooperative groups",
                 "technology and management professionals"
               ].map((p, idx) => (
-                <div key={idx} className="flex items-center gap-2.5 p-3 rounded-xl bg-surface border border-border text-sm text-foreground">
+                <div key={idx} className="flex items-center gap-2.5 p-3 rounded-xl bg-surface border border-border text-base text-foreground">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#08d6d6]" />
                   <span>{p}</span>
                 </div>
@@ -372,21 +372,21 @@ function FranchisePage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-5 lg:order-2">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Financial Model</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Financial Model</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 Revenue Opportunities
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 The model is designed around long-term recurring community needs, providing diverse avenues for business scaling.
               </p>
-              <p className="mt-6 text-sm font-semibold text-[#08d6d6] border-l-2 border-[#08d6d6] pl-4 italic">
+              <p className="mt-6 text-base font-semibold text-[#08d6d6] border-l-2 border-[#08d6d6] pl-4 italic">
                 JanaOne franchises can build recurring revenue through community-based needs.
               </p>
             </div>
 
             <div className="lg:col-span-7 lg:order-1">
               <div className="p-6 rounded-3xl border border-border bg-[#111215]/60">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-4">Franchises can build recurring revenue through:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-4 font-display">Franchises can build recurring revenue through:</p>
                 <div className="grid gap-3 sm:grid-cols-2">
                   {[
                     "memberships",
@@ -399,7 +399,7 @@ function FranchisePage() {
                     "local commerce programs",
                     "community operations"
                   ].map((p, idx) => (
-                    <div key={idx} className="flex items-center gap-2.5 text-sm text-foreground">
+                    <div key={idx} className="flex items-center gap-2.5 text-base text-foreground">
                       <TrendingUp className="h-4 w-4 text-[#08d6d6] shrink-0" />
                       <span>{p}</span>
                     </div>
@@ -415,17 +415,17 @@ function FranchisePage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Social Value</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Social Value</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               Community Impact
             </h2>
-            <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+            <p className="mt-4 text-base leading-relaxed text-ink-soft">
               JanaOne is designed to build cleaner, fairer, and highly operational community ecosystems.
             </p>
           </div>
 
           <div className="p-6 rounded-3xl border border-border bg-[#111215]/40">
-            <p className="text-xs font-bold uppercase tracking-wider text-ink-soft mb-6">Designed to help communities:</p>
+            <p className="text-sm font-bold uppercase tracking-wider text-ink-soft mb-6 font-display">Designed to help communities:</p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {[
                 "reduce transportation inefficiency",
@@ -437,7 +437,7 @@ function FranchisePage() {
                 "create better local coordination",
                 "support AI-enabled workforce participation"
               ].map((item, idx) => (
-                <div key={idx} className="p-4 rounded-2xl bg-surface border border-border text-sm text-foreground">
+                <div key={idx} className="p-4 rounded-2xl bg-surface border border-border text-base text-foreground">
                   <CheckCircle2 className="h-4 w-4 text-[#08d6d6] mb-3" />
                   <span>{item}</span>
                 </div>
@@ -451,7 +451,7 @@ function FranchisePage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Simple. Connected. Coordinated.</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Simple. Connected. Coordinated.</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               How JanaOne Works
             </h2>
@@ -483,8 +483,8 @@ function FranchisePage() {
               <div key={idx} className="p-6 rounded-3xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all flex flex-col justify-between">
                 <div>
                   <span className="font-display text-3xl font-extrabold text-[#08d6d6]/20">{s.step}</span>
-                  <h4 className="mt-4 text-base font-bold text-foreground">{s.title}</h4>
-                  <p className="mt-2 text-sm leading-relaxed text-ink-soft">{s.desc}</p>
+                  <h4 className="mt-4 text-base font-bold text-foreground font-display">{s.title}</h4>
+                  <p className="mt-2 text-base leading-relaxed text-ink-soft">{s.desc}</p>
                 </div>
               </div>
             ))}
@@ -497,7 +497,7 @@ function FranchisePage() {
         <div className="absolute inset-0 grid-bg opacity-20" />
         <div className="container-x relative">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur">
+            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-sm font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur font-display">
               Bring JanaOne to Your City
             </span>
             <h2 className="mt-6 font-display text-4xl font-extrabold leading-tight md:text-5xl">
@@ -505,8 +505,8 @@ function FranchisePage() {
             </h2>
             
             <div className="mt-8 max-w-xl mx-auto p-6 rounded-2xl border border-border bg-[#111215]/80 text-left">
-              <p className="text-xs font-bold uppercase tracking-wider text-ink-soft mb-3">JanaOne combines:</p>
-              <ul className="space-y-2 text-sm">
+              <p className="text-sm font-bold uppercase tracking-wider text-ink-soft mb-3 font-display">JanaOne combines:</p>
+              <ul className="space-y-2 text-base">
                 {[
                   "AI-powered coordination",
                   "local operations",
@@ -522,7 +522,7 @@ function FranchisePage() {
               </ul>
             </div>
 
-            <p className="mt-8 text-lg font-bold text-[#08d6d6]">
+            <p className="mt-8 text-lg font-bold text-[#08d6d6] font-display">
               AI-powered. Community-driven. Locally coordinated.
             </p>
 
@@ -530,7 +530,7 @@ function FranchisePage() {
               <Link
                 to="/"
                 hash="early-access"
-                className="inline-flex items-center gap-2 rounded-full bg-primary px-8 py-4 text-sm font-bold uppercase tracking-wider text-primary-foreground shadow-glow transition-transform hover:-translate-y-0.5 hover:opacity-90"
+                className="inline-flex items-center gap-2 rounded-full bg-primary px-8 py-4 text-sm font-bold uppercase tracking-wider text-primary-foreground shadow-glow transition-transform hover:-translate-y-0.5 hover:opacity-90 font-display"
               >
                 Apply to Become a JanaOne Franchise Partner <ArrowRight className="h-4 w-4" />
               </Link>

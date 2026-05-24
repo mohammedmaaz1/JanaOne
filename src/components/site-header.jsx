@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useLocation } from "@tanstack/react-router";
 import { useState, useEffect, useRef } from "react";
 import { Menu, X, ArrowRight, Sun, Moon } from "lucide-react";
 
@@ -12,7 +12,16 @@ const nav = [
   { to: "/stakeholders", label: "STAKEHOLDERS" },
 ];
 
+const footerNav = [
+  { to: "/jwork", label: "JWORK" },
+  { to: "/about", label: "ABOUT" },
+];
+
 export function SiteHeader() {
+  const location = useLocation();
+  const currentPath = location.pathname;
+  const isSectorsActive = currentPath === "/sectors" || currentPath === "/jwork";
+
   const [open, setOpen] = useState(false);
   const [theme, setTheme] = useState("dark"); // Default is dark matching SSR render
   const [logoLoaded, setLogoLoaded] = useState(false);
@@ -46,14 +55,14 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-xl">
-      <div className="container-x flex h-20 items-center justify-between">
+      <div className="container-x flex h-28 items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-3 group/logo">
           <img 
             ref={imgRef}
             src="/logo.png?v=2" 
             alt="JanaOne Logo" 
-            className={`h-16 md:h-20 w-auto object-contain transition-transform duration-500 ease-out group-hover/logo:scale-105 ${logoLoaded ? "block" : "hidden"}`}
+            className={`h-22 md:h-26 w-auto object-contain transition-transform duration-500 ease-out group-hover/logo:scale-105 ${logoLoaded ? "block" : "hidden"}`}
             onLoad={() => setLogoLoaded(true)}
             onError={() => setLogoLoaded(false)}
           />
@@ -61,19 +70,22 @@ export function SiteHeader() {
 
         {/* Center Navigation */}
         <nav className="hidden items-center gap-6 xl:gap-8 lg:flex h-full">
-          {nav.map((n) => (
-            <Link
-              key={n.to}
-              to={n.to}
-              className="relative flex h-full items-center text-xs font-bold tracking-widest text-ink-soft transition-colors hover:text-foreground"
-              activeProps={{
-                className: "text-foreground after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-primary after:shadow-glow",
-              }}
-              activeOptions={{ exact: n.to === "/" }}
-            >
-              {n.label}
-            </Link>
-          ))}
+          {nav.map((n) => {
+            const isActive = n.to === "/sectors" ? isSectorsActive : (n.to === "/" ? currentPath === "/" : currentPath === n.to);
+            return (
+              <Link
+                key={n.to}
+                to={n.to}
+                className={`relative flex h-full items-center text-[13px] font-bold tracking-widest transition-colors hover:text-foreground ${
+                  isActive
+                    ? "text-foreground after:absolute after:bottom-0 after:left-0 after:right-0 after:h-[2px] after:bg-primary after:shadow-glow"
+                    : "text-ink-soft"
+                }`}
+              >
+                {n.label}
+              </Link>
+            );
+          })}
         </nav>
 
         {/* Right CTA Button & Theme Toggle */}
@@ -93,7 +105,7 @@ export function SiteHeader() {
           <Link
             to="/"
             hash="early-access"
-            className="rounded-full bg-primary px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-primary-foreground shadow-glow transition-transform hover:-translate-y-0.5 hover:opacity-90 flex items-center gap-1.5"
+            className="rounded-full bg-primary px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-primary-foreground shadow-glow transition-transform hover:-translate-y-0.5 hover:opacity-90 flex items-center gap-1.5"
           >
             Request Early Access
             <ArrowRight className="h-3.5 w-3.5" />
@@ -114,25 +126,28 @@ export function SiteHeader() {
       {open && (
         <div className="border-t border-border bg-background lg:hidden animate-in fade-in slide-in-from-top-4 duration-200">
           <div className="container-x flex flex-col gap-2 py-6">
-            {nav.map((n) => (
-              <Link
-                key={n.to}
-                to={n.to}
-                onClick={() => setOpen(false)}
-                className="rounded-xl px-4 py-3 text-sm font-semibold tracking-wider text-ink-soft hover:bg-surface hover:text-foreground"
-                activeProps={{ className: "bg-surface text-foreground font-bold" }}
-                activeOptions={{ exact: n.to === "/" }}
-              >
-                {n.label}
-              </Link>
-            ))}
+            {nav.map((n) => {
+              const isActive = n.to === "/sectors" ? isSectorsActive : (n.to === "/" ? currentPath === "/" : currentPath === n.to);
+              return (
+                <Link
+                  key={n.to}
+                  to={n.to}
+                  onClick={() => setOpen(false)}
+                  className={`rounded-xl px-4 py-3 text-sm font-semibold tracking-wider transition-all hover:bg-surface hover:text-foreground ${
+                    isActive ? "bg-surface text-foreground font-bold" : "text-ink-soft"
+                  }`}
+                >
+                  {n.label}
+                </Link>
+              );
+            })}
 
             <div className="mt-4 flex items-center justify-between border-t border-border pt-4 px-4">
               <span className="text-sm font-semibold tracking-wider text-ink-soft">Theme</span>
               <button
                 onClick={toggleTheme}
                 aria-label="Toggle theme"
-                className="flex h-10 px-4 items-center gap-2 rounded-xl border border-border bg-surface text-foreground transition-all hover:bg-surface hover:text-primary text-xs font-bold uppercase tracking-wider cursor-pointer"
+                className="flex h-10 px-4 items-center gap-2 rounded-xl border border-border bg-surface text-foreground transition-all hover:bg-surface hover:text-primary text-sm font-bold uppercase tracking-wider cursor-pointer"
               >
                 {theme === "dark" ? (
                   <>
@@ -159,6 +174,15 @@ export function SiteHeader() {
           </div>
         </div>
       )}
+
+      {/* Visually hidden footer-subpage submenu to register footer routes with the header navigation */}
+      <nav className="hidden" aria-hidden="true" style={{ display: 'none' }}>
+        {footerNav.map((fn) => (
+          <Link key={fn.to} to={fn.to}>
+            {fn.label}
+          </Link>
+        ))}
+      </nav>
     </header>
   );
 }

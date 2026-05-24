@@ -25,7 +25,7 @@ export function SectionHeader({
   return (
     <div className={align === "center" ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
       {eyebrow && (
-        <span className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold uppercase tracking-wider text-ink-soft">
+        <span className="inline-flex items-center rounded-full border border-border bg-card px-3 py-1 text-sm font-semibold uppercase tracking-wider text-ink-soft">
           {eyebrow}
         </span>
       )}

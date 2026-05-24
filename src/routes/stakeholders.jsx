@@ -28,7 +28,7 @@ function StakeholdersPage() {
         <div className="container-x relative">
           <div className="max-w-4xl">
             {/* Tag badge */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary shadow-glow mb-8">
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-primary shadow-glow mb-8 font-display">
               <span className="h-2 w-2 rounded-full bg-[#08d6d6] shadow-glow animate-pulse" />
               Own. Build. Operate. Grow.
             </div>
@@ -45,7 +45,7 @@ function StakeholdersPage() {
 
             <div className="mt-6 flex flex-wrap gap-3">
               {["Not just users.", "Not just workers.", "Not just investors.", "Stakeholders."].map((item, idx) => (
-                <div key={idx} className="px-4 py-2 rounded-xl bg-surface border border-border text-sm font-bold text-[#08d6d6]">
+                <div key={idx} className="px-4 py-2 rounded-xl bg-surface border border-border text-base font-bold text-[#08d6d6] font-display">
                   {item}
                 </div>
               ))}
@@ -85,17 +85,17 @@ function StakeholdersPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">The AI Shift</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">The AI Shift</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 AI Is Reshaping the Workforce
               </h2>
-              <p className="mt-2 text-lg text-primary font-medium">
+              <p className="mt-2 text-lg text-primary font-medium font-display">
                 SECTION — WHY JANAONE EXISTS
               </p>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 Around the world, professionals are facing the same challenge: AI is increasing efficiency while reducing participation in traditional work models.
               </p>
-              <p className="mt-6 text-sm font-semibold text-[#08d6d6] border-l-2 border-[#08d6d6] pl-4 italic">
+              <p className="mt-6 text-base font-semibold text-[#08d6d6] border-l-2 border-[#08d6d6] pl-4 italic">
                 The future cannot be built only around automation. It must also create participation.
               </p>
             </div>
@@ -105,7 +105,7 @@ function StakeholdersPage() {
                 <div className="absolute top-0 right-0 p-4 opacity-5">
                   <ShieldAlert className="h-24 w-24" />
                 </div>
-                <p className="text-xs font-bold uppercase tracking-wider text-red-400 mb-4">Many people fear:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-red-400 mb-4 font-display">Many people fear:</p>
                 <ul className="space-y-3">
                   {[
                     "job displacement",
@@ -114,7 +114,7 @@ function StakeholdersPage() {
                     "declining economic participation",
                     "loss of local community ecosystems"
                   ].map((p, idx) => (
-                    <li key={idx} className="flex items-start gap-2.5 text-sm text-foreground">
+                    <li key={idx} className="flex items-start gap-2.5 text-base text-foreground">
                       <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-red-400" />
                       <span>{p}</span>
                     </li>
@@ -131,17 +131,17 @@ function StakeholdersPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6 lg:order-2">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">SECTION — THE JANAONE STAKEHOLDER MODEL</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">SECTION — THE JANAONE STAKEHOLDER MODEL</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 People-First AI Requires People Participation
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 JanaOne is designed around a simple belief: The people who help build and operate AI-powered ecosystems should participate in their long-term value.
               </p>
 
               <div className="mt-6 p-4 rounded-xl bg-surface border border-border">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-3">This includes:</p>
-                <div className="grid grid-cols-2 gap-2 text-sm text-foreground">
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-3 font-display">This includes:</p>
+                <div className="grid grid-cols-2 gap-2 text-base text-foreground">
                   {[
                     "IT professionals",
                     "management professionals",
@@ -162,17 +162,17 @@ function StakeholdersPage() {
 
             <div className="lg:col-span-6 lg:order-1">
               <div className="p-6 rounded-3xl border border-border bg-[#111215]/80">
-                <p className="text-xs font-bold uppercase tracking-wider text-primary mb-3">Not Just Ownership. Participation.</p>
-                <p className="text-sm leading-relaxed text-ink-soft mb-6">
+                <p className="text-sm font-bold uppercase tracking-wider text-primary mb-3 font-display">Not Just Ownership. Participation.</p>
+                <p className="text-base leading-relaxed text-ink-soft mb-6">
                   JanaOne stakeholders contribute through: technology development, operational coordination, ecosystem management, local partnerships, workforce organization, service delivery, and community infrastructure growth.
                 </p>
 
                 {/* Alignment block */}
                 <div className="p-4 rounded-2xl bg-surface border border-border">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-3">This creates alignment between:</p>
-                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-xs font-extrabold uppercase tracking-wider">
+                  <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-3 font-display">This creates alignment between:</p>
+                  <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 text-center text-sm font-extrabold uppercase tracking-wider">
                     {["AI", "Operations", "Workforce", "Communities"].map((lbl, idx) => (
-                      <div key={idx} className="p-3 rounded-lg border border-border bg-background shadow-soft text-foreground">
+                      <div key={idx} className="p-3 rounded-lg border border-border bg-background shadow-soft text-foreground font-display">
                         {lbl}
                       </div>
                     ))}
@@ -188,7 +188,7 @@ function StakeholdersPage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Ecosystem Pillars</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Ecosystem Pillars</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               The Three Stakeholder Ecosystems
             </h2>
@@ -198,17 +198,17 @@ function StakeholdersPage() {
             {/* IT STAKEHOLDERS */}
             <div className="p-6 rounded-3xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all flex flex-col justify-between">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-wider text-primary">Intelligence Layer</span>
-                <h3 className="mt-2 text-xl font-bold text-foreground">IT STAKEHOLDERS</h3>
-                <p className="text-xs font-semibold text-[#08d6d6]">Building the Intelligence Layer</p>
+                <span className="text-sm font-bold uppercase tracking-wider text-primary font-display">Intelligence Layer</span>
+                <h3 className="mt-2 text-2xl font-bold text-foreground font-display">IT STAKEHOLDERS</h3>
+                <p className="text-sm font-semibold text-[#08d6d6] mt-1 font-display">Building the Intelligence Layer</p>
                 
-                <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+                <p className="mt-4 text-base leading-relaxed text-ink-soft">
                   IT stakeholders help create and evolve the Jana AI ecosystem.
                 </p>
 
                 <div className="mt-4 p-4 rounded-xl bg-surface border border-border">
-                  <p className="text-xs font-bold uppercase tracking-wider text-ink-soft mb-2">Areas of Participation</p>
-                  <ul className="space-y-1.5 text-xs text-foreground">
+                  <p className="text-sm font-bold uppercase tracking-wider text-ink-soft mb-2 font-display">Areas of Participation</p>
+                  <ul className="space-y-1.5 text-base text-foreground">
                     {[
                       "AI workflow systems",
                       "platform engineering",
@@ -228,11 +228,11 @@ function StakeholdersPage() {
                 </div>
 
                 <div className="mt-4 p-4 rounded-xl bg-surface border border-border">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-2">Why IT Professionals Join</p>
-                  <p className="text-xs leading-relaxed text-ink-soft mb-2">
+                  <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-2 font-display">Why IT Professionals Join</p>
+                  <p className="text-sm leading-relaxed text-ink-soft mb-2">
                     Most AI platforms centralize ownership while developers become replaceable resources. JanaOne creates a different model where IT professionals can:
                   </p>
-                  <ul className="space-y-1 text-xs text-foreground">
+                  <ul className="space-y-1.5 text-base text-foreground">
                     {[
                       "participate in ecosystem growth",
                       "contribute to real-world AI systems",
@@ -241,7 +241,7 @@ function StakeholdersPage() {
                       "participate in long-term platform value creation"
                     ].map((item, idx) => (
                       <li key={idx} className="flex items-start gap-1">
-                        <CheckCircle2 className="h-3 w-3 text-[#08d6d6] shrink-0 mt-0.5" />
+                        <CheckCircle2 className="h-4 w-4 text-[#08d6d6] shrink-0 mt-0.5" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -250,25 +250,25 @@ function StakeholdersPage() {
               </div>
 
               <div className="mt-6 pt-4 border-t border-border/40 text-center">
-                <span className="text-xs font-extrabold uppercase tracking-widest text-[#08d6d6] block">The Vision</span>
-                <p className="text-sm font-bold text-foreground mt-1">Don’t Just Work for AI Platforms. Help Own and Build Them.</p>
+                <span className="text-sm font-extrabold uppercase tracking-widest text-[#08d6d6] block font-display">The Vision</span>
+                <p className="text-base font-bold text-foreground mt-1 font-display">Don’t Just Work for AI Platforms. Help Own and Build Them.</p>
               </div>
             </div>
 
             {/* MANAGEMENT STAKEHOLDERS */}
             <div className="p-6 rounded-3xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all flex flex-col justify-between">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-wider text-primary">Operational Scale</span>
-                <h3 className="mt-2 text-xl font-bold text-foreground">MANAGEMENT STAKEHOLDERS</h3>
-                <p className="text-xs font-semibold text-[#08d6d6]">Organizing the Operational Infrastructure of the AI Era</p>
+                <span className="text-sm font-bold uppercase tracking-wider text-primary font-display">Operational Scale</span>
+                <h3 className="mt-2 text-2xl font-bold text-foreground font-display">MANAGEMENT STAKEHOLDERS</h3>
+                <p className="text-sm font-semibold text-[#08d6d6] mt-1 font-display">Organizing the Operational Infrastructure of the AI Era</p>
                 
-                <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+                <p className="mt-4 text-base leading-relaxed text-ink-soft">
                   Management stakeholders coordinate the systems that allow ecosystems to scale.
                 </p>
 
                 <div className="mt-4 p-4 rounded-xl bg-surface border border-border">
-                  <p className="text-xs font-bold uppercase tracking-wider text-ink-soft mb-2">Areas of Participation</p>
-                  <ul className="space-y-1.5 text-xs text-foreground">
+                  <p className="text-sm font-bold uppercase tracking-wider text-ink-soft mb-2 font-display">Areas of Participation</p>
+                  <ul className="space-y-1.5 text-base text-foreground">
                     {[
                       "partnerships",
                       "procurement",
@@ -288,11 +288,11 @@ function StakeholdersPage() {
                 </div>
 
                 <div className="mt-4 p-4 rounded-xl bg-surface border border-border">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-2">Why Management Professionals Join</p>
-                  <p className="text-xs leading-relaxed text-ink-soft mb-2">
+                  <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-2 font-display">Why Management Professionals Join</p>
+                  <p className="text-sm leading-relaxed text-ink-soft mb-2">
                     The future economy will require a new generation of ecosystem coordinators. JanaOne creates opportunities to:
                   </p>
-                  <ul className="space-y-1 text-xs text-foreground">
+                  <ul className="space-y-1.5 text-base text-foreground">
                     {[
                       "help organize AI-powered operations",
                       "coordinate large-scale ecosystems",
@@ -301,7 +301,7 @@ function StakeholdersPage() {
                       "build long-term infrastructure value"
                     ].map((item, idx) => (
                       <li key={idx} className="flex items-start gap-1">
-                        <CheckCircle2 className="h-3 w-3 text-[#08d6d6] shrink-0 mt-0.5" />
+                        <CheckCircle2 className="h-4 w-4 text-[#08d6d6] shrink-0 mt-0.5" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -310,25 +310,25 @@ function StakeholdersPage() {
               </div>
 
               <div className="mt-6 pt-4 border-t border-border/40 text-center">
-                <span className="text-xs font-extrabold uppercase tracking-widest text-[#08d6d6] block">The Vision</span>
-                <p className="text-sm font-bold text-foreground mt-1">Help Coordinate the Future Infrastructure of Connected Communities.</p>
+                <span className="text-sm font-extrabold uppercase tracking-widest text-[#08d6d6] block font-display">The Vision</span>
+                <p className="text-base font-bold text-foreground mt-1 font-display">Help Coordinate the Future Infrastructure of Connected Communities.</p>
               </div>
             </div>
 
             {/* SUPPORT & COMMUNITY STAKEHOLDERS */}
             <div className="p-6 rounded-3xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all flex flex-col justify-between">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-wider text-primary">On-The-Ground Operations</span>
-                <h3 className="mt-2 text-xl font-bold text-foreground">SUPPORT & COMMUNITY STAKEHOLDERS</h3>
-                <p className="text-xs font-semibold text-[#08d6d6]">Local Operations. Real Community Impact.</p>
+                <span className="text-sm font-bold uppercase tracking-wider text-primary font-display">On-The-Ground Operations</span>
+                <h3 className="mt-2 text-2xl font-bold text-foreground font-display">SUPPORT & COMMUNITY STAKEHOLDERS</h3>
+                <p className="text-sm font-semibold text-[#08d6d6] mt-1 font-display">Local Operations. Real Community Impact.</p>
                 
-                <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+                <p className="mt-4 text-base leading-relaxed text-ink-soft">
                   Support stakeholders are the operational foundation of local ecosystems. They help communities function every day.
                 </p>
 
                 <div className="mt-4 p-4 rounded-xl bg-surface border border-border">
-                  <p className="text-xs font-bold uppercase tracking-wider text-ink-soft mb-2">Areas of Participation</p>
-                  <ul className="space-y-1.5 text-xs text-foreground">
+                  <p className="text-sm font-bold uppercase tracking-wider text-ink-soft mb-2 font-display">Areas of Participation</p>
+                  <ul className="space-y-1.5 text-base text-foreground">
                     {[
                       "mobility coordination",
                       "customer support",
@@ -347,10 +347,10 @@ function StakeholdersPage() {
                 </div>
 
                 <div className="mt-4 p-4 rounded-xl bg-surface border border-border">
-                  <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-2">Why Support Professionals Join</p>
-                  <div className="grid grid-cols-2 gap-3 text-xs mb-2">
+                  <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-2 font-display">Why Support Professionals Join</p>
+                  <div className="grid grid-cols-2 gap-3 text-sm mb-2">
                     <div>
-                      <p className="font-bold text-red-400">Traditional gig work creates:</p>
+                      <p className="font-bold text-red-400 font-display">Traditional gig work creates:</p>
                       <ul className="space-y-0.5 text-ink-soft">
                         <li>instability</li>
                         <li>inefficiency</li>
@@ -359,7 +359,7 @@ function StakeholdersPage() {
                       </ul>
                     </div>
                     <div>
-                      <p className="font-bold text-primary">JanaOne creates:</p>
+                      <p className="font-bold text-primary font-display">JanaOne creates:</p>
                       <ul className="space-y-0.5 text-ink-soft">
                         <li>recurring opportunities</li>
                         <li>coordinated ecosystems</li>
@@ -368,9 +368,9 @@ function StakeholdersPage() {
                       </ul>
                     </div>
                   </div>
-                  <ul className="space-y-1 text-xs text-foreground">
+                  <ul className="space-y-1 text-base text-foreground">
                     <li className="flex items-start gap-1">
-                      <CheckCircle2 className="h-3 w-3 text-[#08d6d6] shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-3.5 w-3.5 text-[#08d6d6] shrink-0 mt-0.5" />
                       <span>long-term ecosystem growth</span>
                     </li>
                   </ul>
@@ -378,8 +378,8 @@ function StakeholdersPage() {
               </div>
 
               <div className="mt-6 pt-4 border-t border-border/40 text-center">
-                <span className="text-xs font-extrabold uppercase tracking-widest text-[#08d6d6] block">The Vision</span>
-                <p className="text-sm font-bold text-foreground mt-1">AI Should Empower Workers — Not Replace Them.</p>
+                <span className="text-sm font-extrabold uppercase tracking-widest text-[#08d6d6] block font-display">The Vision</span>
+                <p className="text-base font-bold text-foreground mt-1 font-display">AI Should Empower Workers — Not Replace Them.</p>
               </div>
             </div>
           </div>
@@ -390,14 +390,14 @@ function StakeholdersPage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Financial Inclusion</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Financial Inclusion</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               The Two-Income Ecosystem
             </h2>
-            <p className="mt-2 text-lg text-primary font-medium">
+            <p className="mt-2 text-lg text-primary font-medium font-display">
               Beyond Traditional Work Models
             </p>
-            <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+            <p className="mt-4 text-base leading-relaxed text-ink-soft">
               Most people today earn only from labor. JanaOne is designed to create multiple layers of participation.
             </p>
           </div>
@@ -423,8 +423,8 @@ function StakeholdersPage() {
             ].map((item, idx) => (
               <div key={idx} className="p-6 rounded-3xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all flex flex-col justify-between">
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#08d6d6]">{item.layer}</span>
-                  <p className="mt-3 text-sm leading-relaxed text-foreground">{item.desc}</p>
+                  <span className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] font-display">{item.layer}</span>
+                  <p className="mt-3 text-base leading-relaxed text-foreground">{item.desc}</p>
                 </div>
               </div>
             ))}
@@ -437,17 +437,17 @@ function StakeholdersPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Why This Model Matters</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Why This Model Matters</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 The Future Needs More Than Technology
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 The AI era will not succeed through automation alone. It will require trusted local ecosystems, workforce participation, operational coordination, community infrastructure, economic inclusion, and human-centered systems.
               </p>
 
               <div className="mt-6 p-6 rounded-2xl border border-border bg-[#111215]/60">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-3">JanaOne Creates Alignment Between:</p>
-                <ul className="space-y-2 text-sm text-foreground">
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-3 font-display">JanaOne Creates Alignment Between:</p>
+                <ul className="space-y-2 text-base text-foreground">
                   {[
                     "AI systems",
                     "workforce ecosystems",
@@ -467,7 +467,7 @@ function StakeholdersPage() {
 
             <div className="lg:col-span-6">
               <div className="p-6 rounded-3xl border border-border bg-[#111215]/80">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-4">This alignment creates stronger:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-4 font-display">This alignment creates stronger:</p>
                 <div className="grid gap-3 sm:grid-cols-2">
                   {[
                     "adoption",
@@ -476,7 +476,7 @@ function StakeholdersPage() {
                     "scalability",
                     "local network effects"
                   ].map((item, idx) => (
-                    <div key={idx} className="p-4 rounded-xl bg-surface border border-border text-sm text-foreground flex items-center gap-2">
+                    <div key={idx} className="p-4 rounded-xl bg-surface border border-border text-base text-foreground flex items-center gap-2 font-display font-semibold">
                       <CheckCircle2 className="h-4 w-4 text-primary shrink-0" />
                       <span>{item}</span>
                     </div>
@@ -493,25 +493,25 @@ function StakeholdersPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-7">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Decentralized Foundation</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Decentralized Foundation</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 A New Kind of Infrastructure Company
               </h2>
-              <p className="mt-2 text-lg text-primary font-medium">
+              <p className="mt-2 text-lg text-primary font-medium font-display">
                 Built With Communities — Not Just For Them
               </p>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 Most platforms extract value from communities. JanaOne is designed to help communities participate in the infrastructure they help create.
               </p>
             </div>
 
             <div className="lg:col-span-5">
               <div className="p-6 rounded-3xl border border-border bg-[#111215]/60">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-3">The Long-Term Vision</p>
-                <p className="text-sm leading-relaxed text-ink-soft mb-4">
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-3 font-display">The Long-Term Vision</p>
+                <p className="text-base leading-relaxed text-ink-soft mb-4">
                   A global network of IT professionals, management professionals, service professionals, local operators, ecosystem coordinators, and community leaders working together to build:
                 </p>
-                <div className="p-3 rounded-xl bg-surface border border-border text-center text-sm font-bold text-foreground">
+                <div className="p-3 rounded-xl bg-surface border border-border text-center text-base font-bold text-foreground font-display">
                   the operational infrastructure layer for the AI era.
                 </div>
               </div>
@@ -525,21 +525,21 @@ function StakeholdersPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6 lg:order-2">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Advantage</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Advantage</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 Why This Creates Long-Term Strength
               </h2>
-              <p className="mt-2 text-lg text-primary font-medium">
+              <p className="mt-2 text-lg text-primary font-medium font-display">
                 SECTION — THE STAKEHOLDER ADVANTAGE
               </p>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 Stakeholders do more than invest. They contribute, coordinate, recruit, support operations, strengthen ecosystems, create local trust, and expand communities.
               </p>
             </div>
 
             <div className="lg:col-span-6 lg:order-1">
               <div className="p-6 rounded-3xl border border-border bg-[#111215]/80">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-4">This creates:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-4 font-display">This creates:</p>
                 <div className="grid gap-3 sm:grid-cols-2">
                   {[
                     "stronger retention",
@@ -548,7 +548,7 @@ function StakeholdersPage() {
                     "community network effects",
                     "infrastructure defensibility"
                   ].map((p, idx) => (
-                    <div key={idx} className="flex items-center gap-2.5 text-sm text-foreground">
+                    <div key={idx} className="flex items-center gap-2.5 text-base text-foreground">
                       <span className="h-1.5 w-1.5 rounded-full bg-[#08d6d6]" />
                       <span>{p}</span>
                     </div>
@@ -564,18 +564,18 @@ function StakeholdersPage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="max-w-3xl">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Inclusion</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Inclusion</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               Building the Future Together
             </h2>
-            <p className="mt-2 text-lg text-primary font-medium">
+            <p className="mt-2 text-lg text-primary font-medium font-display">
               AI Infrastructure Should Not Belong to a Few Companies Alone
             </p>
-            <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+            <p className="mt-4 text-base leading-relaxed text-ink-soft">
               The next generation of infrastructure should include participation, coordination, community ownership, workforce inclusion, and local ecosystem growth.
             </p>
             <div className="mt-6 p-4 rounded-xl bg-surface border border-border max-w-md">
-              <p className="text-sm font-bold text-[#08d6d6]">
+              <p className="text-base font-bold text-[#08d6d6] font-display">
                 JanaOne is building: a People-First AI Infrastructure Network.
               </p>
             </div>
@@ -588,7 +588,7 @@ function StakeholdersPage() {
         <div className="absolute inset-0 grid-bg opacity-20" />
         <div className="container-x relative">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur">
+            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-sm font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur font-display">
               Own. Build. Operate. Grow.
             </span>
             <h2 className="mt-6 font-display text-4xl font-extrabold leading-tight md:text-5xl">
@@ -626,9 +626,9 @@ function StakeholdersPage() {
 
             {/* Footer Tagline */}
             <div className="mt-16 pt-8 border-t border-border/40 text-center">
-              <p className="text-lg font-bold text-[#08d6d6]">JanaOne</p>
-              <p className="text-sm font-semibold text-foreground uppercase tracking-widest mt-1">The People-First AI Infrastructure Network</p>
-              <p className="text-xs text-ink-soft mt-1">Connected Communities. Shared Participation. Intelligent Coordination.</p>
+              <p className="text-2xl font-bold text-[#08d6d6] font-display">JanaOne</p>
+              <p className="text-sm font-semibold text-foreground uppercase tracking-widest mt-1 font-display">The People-First AI Infrastructure Network</p>
+              <p className="text-sm text-ink-soft mt-1">Connected Communities. Shared Participation. Intelligent Coordination.</p>
             </div>
           </div>
         </div>

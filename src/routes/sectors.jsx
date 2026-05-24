@@ -171,7 +171,7 @@ function SectorsPage() {
         <div className="container-x relative">
           <div className="max-w-4xl">
             {/* Tag badge */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary shadow-glow mb-8 animate-pulse">
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-primary shadow-glow mb-8 animate-pulse">
               <span className="h-2 w-2 rounded-full bg-[#08d6d6]" />
               One Platform. Many Sectors. One Connected Life.
             </div>
@@ -205,28 +205,28 @@ function SectorsPage() {
                         </div>
                         <div>
                           <h3 className="text-2xl font-bold text-foreground">{s.brand}</h3>
-                          <p className="text-xs font-semibold text-[#08d6d6]">{s.subtitle}</p>
+                          <p className="text-sm font-semibold text-[#08d6d6]">{s.subtitle}</p>
                         </div>
                       </div>
 
                       <div className="mt-6">
-                        <p className="text-xs font-bold uppercase tracking-wider text-ink-soft mb-2">Overview</p>
-                        <p className="text-sm leading-relaxed text-foreground">{s.overview}</p>
+                        <p className="text-sm font-bold uppercase tracking-wider text-ink-soft mb-2">Overview</p>
+                        <p className="text-base leading-relaxed text-foreground">{s.overview}</p>
                       </div>
 
                       <div className="mt-6 p-4 rounded-xl border border-primary/20 bg-primary/5">
-                        <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-2">AI Coordination</p>
-                        <p className="text-xs leading-relaxed text-ink-soft">{s.ai}</p>
+                        <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-2">AI Coordination</p>
+                        <p className="text-base leading-relaxed text-ink-soft">{s.ai}</p>
                       </div>
                     </div>
 
                     {/* Right Column: Services, Recurring Examples, Benefits */}
                     <div className="lg:col-span-7 space-y-6">
                       <div>
-                        <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-3">Services</p>
+                        <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-3">Services</p>
                         <div className="flex flex-wrap gap-1.5">
                           {s.services.map((service, idy) => (
-                            <span key={idy} className="px-2.5 py-1 rounded-md bg-surface border border-border text-xs text-ink-soft">
+                            <span key={idy} className="px-2.5 py-1 rounded-md bg-surface border border-border text-sm text-ink-soft">
                               {service}
                             </span>
                           ))}
@@ -235,10 +235,10 @@ function SectorsPage() {
 
                       <div className="grid gap-6 sm:grid-cols-2">
                         <div className="p-5 rounded-2xl bg-surface border border-border">
-                          <p className="text-xs font-bold uppercase tracking-wider text-primary mb-3">Recurring Program Examples</p>
+                          <p className="text-sm font-bold uppercase tracking-wider text-primary mb-3">Recurring Program Examples</p>
                           <ul className="space-y-1.5">
                             {s.recurring.map((rec, idz) => (
-                              <li key={idz} className="flex items-start gap-2 text-xs text-foreground">
+                              <li key={idz} className="flex items-start gap-2 text-base text-foreground">
                                 <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#08d6d6]" />
                                 <span>{rec}</span>
                               </li>
@@ -247,10 +247,10 @@ function SectorsPage() {
                         </div>
 
                         <div className="p-5 rounded-2xl bg-surface border border-border">
-                          <p className="text-xs font-bold uppercase tracking-wider text-primary mb-3">Benefits</p>
+                          <p className="text-sm font-bold uppercase tracking-wider text-primary mb-3">Benefits</p>
                           <ul className="space-y-1.5">
                             {s.benefits.map((ben, idw) => (
-                              <li key={idw} className="flex items-start gap-2 text-xs text-foreground">
+                              <li key={idw} className="flex items-start gap-2 text-base text-foreground">
                                 <CheckCircle2 className="h-3.5 w-3.5 text-[#08d6d6] shrink-0 mt-0.5" />
                                 <span>{ben}</span>
                               </li>
@@ -272,13 +272,13 @@ function SectorsPage() {
         <div className="absolute inset-0 grid-bg opacity-20" />
         <div className="container-x relative text-center">
           <div className="max-w-3xl mx-auto">
-            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur">
+            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-sm font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur">
               Page Closing Section
             </span>
             <h2 className="mt-6 font-display text-4xl font-extrabold leading-tight md:text-5xl">
               JanaOne Organizes Life by Sectors
             </h2>
-            <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+            <p className="mt-4 text-base leading-relaxed text-ink-soft">
               Every sector has different services, providers, schedules, documents, payments, and follow-up needs. JanaOne brings them together through one connected platform.
             </p>
             <p className="mt-8 text-xl font-bold text-[#08d6d6]">

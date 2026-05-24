@@ -41,7 +41,7 @@ function PeopleFirstAIPage() {
 
         <div className="container-x relative flex flex-col items-center text-center">
           {/* Active Badge */}
-          <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary shadow-glow">
+          <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-primary shadow-glow">
             <span className="h-2 w-2 rounded-full bg-primary animate-pulse" />
             Our Core Vision
           </div>
@@ -62,7 +62,7 @@ function PeopleFirstAIPage() {
 
           {/* Slogan strip */}
           <div className="mt-12 p-6 rounded-3xl border border-primary/10 bg-primary/5 max-w-2xl text-center shadow-glow">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-primary">Ethos Statement</h4>
+            <h4 className="text-sm font-bold uppercase tracking-widest text-primary">Ethos Statement</h4>
             <p className="mt-2 text-lg font-bold text-foreground">
               Work Less. Earn More. Live Better.
             </p>
@@ -112,7 +112,7 @@ function PeopleFirstAIPage() {
       <section className="bg-background py-20 border-b border-border">
         <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-center">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-destructive/20 bg-destructive/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#f65c5c] mb-6">
+            <div className="inline-flex items-center gap-2 rounded-full border border-destructive/20 bg-destructive/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-[#f65c5c] mb-6">
               <AlertTriangle className="h-3.5 w-3.5" />
               The Centralization Threat
             </div>
@@ -127,7 +127,7 @@ function PeopleFirstAIPage() {
             </p>
 
             <div className="mt-8 p-6 rounded-3xl border border-destructive/10 bg-destructive/5">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-[#f65c5c]">The Risk Matrix</h4>
+              <h4 className="text-sm font-bold uppercase tracking-widest text-[#f65c5c]">The Risk Matrix</h4>
               <p className="mt-2 text-sm leading-relaxed text-ink-soft">
                 This creates a future where efficiencies only benefit companies, workers lose income, local businesses cannot compete, and communities become dependent on centralized platforms. The disruption will not happen equally. Some cities will adapt quickly, while others will experience economic instability, unemployment, and fragmentation.
               </p>
@@ -135,7 +135,7 @@ function PeopleFirstAIPage() {
           </div>
 
           <div className="p-8 rounded-3xl border border-border bg-[#111215]/80 relative overflow-hidden">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-primary mb-6">System Disconnects We Reject</h3>
+            <h3 className="text-sm font-bold uppercase tracking-widest text-primary mb-6">System Disconnects We Reject</h3>
             <ul className="space-y-4">
               {[
                 "Centralized wealth concentration that extracts local capital.",
@@ -170,7 +170,7 @@ function PeopleFirstAIPage() {
             ].map((p, idx) => (
               <div key={idx} className="p-6 rounded-2xl border border-border bg-[#111215]/40 hover:border-primary/20 transition-all">
                 <h4 className="text-sm font-bold uppercase tracking-wider text-primary">{p.label}</h4>
-                <p className="mt-2 text-xs text-ink-soft">{p.desc}</p>
+                <p className="mt-2 text-base text-ink-soft">{p.desc}</p>
               </div>
             ))}
           </div>
@@ -221,7 +221,7 @@ function PeopleFirstAIPage() {
           <div className="grid gap-8 md:grid-cols-2 mt-12 text-left">
             {/* What people don't want */}
             <div className="p-8 rounded-3xl border border-border bg-[#111215]/80">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-[#f65c5c] mb-6">What People Do Not Want</h4>
+              <h4 className="text-sm font-bold uppercase tracking-widest text-[#f65c5c] mb-6">What People Do Not Want</h4>
               <ul className="space-y-4 text-sm text-ink-soft">
                 {["Doctor appointments & medical wait times", "Complicated transportation bookings", "Endless intake forms & manual uploads", "Delayed approvals & red tape", "Unreliable service calls & support loops"].map((item, idx) => (
                   <li key={idx} className="flex gap-3">
@@ -234,7 +234,7 @@ function PeopleFirstAIPage() {
 
             {/* What people want */}
             <div className="p-8 rounded-3xl border border-border bg-primary/5 border-primary/20 shadow-glow">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-primary mb-6">What People Actually Want</h4>
+              <h4 className="text-sm font-bold uppercase tracking-widest text-primary mb-6">What People Actually Want</h4>
               <ul className="space-y-4 text-sm text-ink-soft">
                 {["To get better and stay healthy", "To reach work or school reliably", "To solve domestic problems instantly", "To fully support their families", "To complete important life tasks with ease"].map((item, idx) => (
                   <li key={idx} className="flex gap-3 text-foreground font-semibold">
@@ -272,8 +272,8 @@ function PeopleFirstAIPage() {
                 <div className="flex h-16 w-16 items-center justify-center rounded-full bg-surface border-2 border-border text-primary font-display font-bold text-sm shadow-soft">
                   {p.step}
                 </div>
-                <h3 className="mt-6 text-sm font-bold text-foreground">{p.label}</h3>
-                <p className="mt-3 text-xs leading-relaxed text-ink-soft max-w-[220px]">{p.desc}</p>
+                <h3 className="mt-6 text-base font-bold text-foreground">{p.label}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-ink-soft max-w-[220px]">{p.desc}</p>
               </div>
             ))}
           </div>
@@ -298,8 +298,8 @@ function PeopleFirstAIPage() {
           <div className="grid gap-6 sm:grid-cols-2">
             {/* Machine */}
             <div className="p-6 rounded-3xl border border-border bg-[#111215]/60">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-primary mb-4">What AI Should Do</h4>
-              <ul className="space-y-3 text-xs text-ink-soft">
+              <h4 className="text-sm font-bold uppercase tracking-widest text-primary mb-4">What AI Should Do</h4>
+              <ul className="space-y-3 text-base text-ink-soft">
                 {["Reduce operational friction", "Simplify dispatch complexity", "Improve routing productivity", "Increase resource efficiency", "Manage data indexing"].map((item, idx) => (
                   <li key={idx} className="flex gap-2">
                     <span className="text-primary font-bold">•</span>
@@ -311,8 +311,8 @@ function PeopleFirstAIPage() {
 
             {/* Human */}
             <div className="p-6 rounded-3xl border border-border bg-[#111215]/60">
-              <h4 className="text-xs font-bold uppercase tracking-widest text-primary mb-4">What Humans Provide</h4>
-              <ul className="space-y-3 text-xs text-ink-soft">
+              <h4 className="text-sm font-bold uppercase tracking-widest text-primary mb-4">What Humans Provide</h4>
+              <ul className="space-y-3 text-base text-ink-soft">
                 {["Unconditional local trust", "Genuine human empathy", "Operational accountability", "Local understanding", "Relationship management", "Case ownership & support"].map((item, idx) => (
                   <li key={idx} className="flex gap-2">
                     <span className="text-primary font-bold">•</span>
@@ -347,7 +347,7 @@ function PeopleFirstAIPage() {
                 <p className="mt-3 text-sm text-ink-soft leading-relaxed">
                   People continue earning standard direct service income from delivery, coordination, operations, and technical assistance:
                 </p>
-                <ul className="mt-4 space-y-2 text-xs text-ink-soft">
+                <ul className="mt-4 space-y-2 text-base text-ink-soft">
                   {["Mobility & smart transportation services", "Healthcare support & wellness management", "Home services & domestic maintenance", "Professional consulting, education & onboarding", "Last-mile local delivery & hub operations"].map((item, idx) => (
                     <li key={idx} className="flex gap-2">
                       <span className="text-primary">•</span>
@@ -367,7 +367,7 @@ function PeopleFirstAIPage() {
                 <p className="mt-3 text-sm text-ink-soft leading-relaxed">
                   Workers, professionals, and operators participate directly in the efficiency gains and platform ownership of the local ecosystem:
                 </p>
-                <ul className="mt-4 space-y-2 text-xs text-ink-soft">
+                <ul className="mt-4 space-y-2 text-base text-ink-soft">
                   {["Cooperative local ownership shares", "Regular platform efficiency dividends", "Operational management coordinates", "Local infrastructure participation nodes", "Data governance & localized franchise gains"].map((item, idx) => (
                     <li key={idx} className="flex gap-2">
                       <span className="text-primary">•</span>
@@ -494,7 +494,7 @@ function PeopleFirstAIPage() {
             </Link>
           </div>
 
-          <div className="mt-16 text-xs uppercase tracking-widest text-ink-soft font-bold space-y-2">
+          <div className="mt-16 text-sm uppercase tracking-widest text-ink-soft font-bold space-y-2">
             <div>The AI Era Needs Human-Centered Infrastructure.</div>
             <div className="text-primary font-extrabold">The AI Era Needs People-First AI.</div>
           </div>

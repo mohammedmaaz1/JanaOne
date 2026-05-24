@@ -182,7 +182,7 @@ function PlatformPage() {
         <div className="container-x relative">
           <div className="max-w-4xl">
             {/* Tag badge */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary shadow-glow mb-8 animate-pulse">
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-primary shadow-glow mb-8 animate-pulse font-display">
               <span className="h-2 w-2 rounded-full bg-[#08d6d6]" />
               The Intelligence Behind the JanaOne Ecosystem
             </div>
@@ -195,7 +195,7 @@ function PlatformPage() {
               JanaOne is not just an app. It is an AI-powered coordination platform that understands everyday needs, converts them into service workflows, and coordinates people, providers, schedules, supplies, payments, and follow-up.
             </p>
 
-            <p className="mt-4 text-base font-bold text-[#08d6d6] max-w-2xl border-l border-primary/30 pl-4 italic">
+            <p className="mt-4 text-lg font-bold text-[#08d6d6] max-w-2xl border-l border-primary/30 pl-4 italic font-display">
               Jana AI is the intelligence layer that helps every JanaOne sector work as one connected ecosystem.
             </p>
           </div>
@@ -219,29 +219,29 @@ function PlatformPage() {
                         </div>
                       </div>
                       
-                      <h3 className="mt-6 text-2xl font-bold text-foreground">{c.title}</h3>
-                      <p className="text-sm font-semibold text-[#08d6d6] mt-1">{c.subtitle}</p>
+                      <h3 className="mt-6 text-2xl font-bold text-foreground font-display">{c.title}</h3>
+                      <p className="text-base font-semibold text-[#08d6d6] mt-1 font-display">{c.subtitle}</p>
                       
-                      <p className="mt-4 text-sm leading-relaxed text-ink-soft">{c.desc}</p>
+                      <p className="mt-4 text-base leading-relaxed text-ink-soft">{c.desc}</p>
 
                       {c.example && (
-                        <div className="mt-6 p-4 rounded-xl border border-primary/20 bg-primary/5 text-xs text-ink-soft leading-relaxed">
+                        <div className="mt-6 p-4 rounded-xl border border-primary/20 bg-primary/5 text-sm text-ink-soft leading-relaxed">
                           {c.example}
                         </div>
                       )}
 
                       {c.philosophy && (
-                        <div className="mt-6 p-4 rounded-xl border border-border bg-surface text-sm font-bold text-[#08d6d6] leading-relaxed">
+                        <div className="mt-6 p-4 rounded-xl border border-border bg-surface text-base font-bold text-[#08d6d6] leading-relaxed font-display">
                           {c.philosophy}
                         </div>
                       )}
                     </div>
 
                     <div className="lg:col-span-7">
-                      <p className="text-xs font-bold uppercase tracking-wider text-ink-soft mb-4">{c.identifiesLabel}</p>
+                      <p className="text-sm font-bold uppercase tracking-wider text-ink-soft mb-4 font-display">{c.identifiesLabel}</p>
                       <div className="grid gap-2 sm:grid-cols-2">
                         {c.identifies.map((item, idy) => (
-                          <div key={idy} className="flex items-center gap-2.5 text-sm text-foreground">
+                          <div key={idy} className="flex items-center gap-2.5 text-base text-foreground">
                             <CheckCircle2 className="h-4 w-4 text-[#08d6d6] shrink-0" />
                             <span>{item}</span>
                           </div>
@@ -261,7 +261,7 @@ function PlatformPage() {
         <div className="absolute inset-0 grid-bg opacity-20" />
         <div className="container-x relative text-center">
           <div className="max-w-3xl mx-auto">
-            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur">
+            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-sm font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur font-display">
               Platform Summary
             </span>
             <h2 className="mt-6 font-display text-4xl font-extrabold leading-tight md:text-5xl">
@@ -270,13 +270,13 @@ function PlatformPage() {
             
             <div className="mt-8 grid gap-4 max-w-lg mx-auto text-left">
               <div className="p-4 rounded-xl bg-[#111215]/80 border border-border text-center">
-                <p className="text-base text-foreground font-semibold">JanaOne brings services together.</p>
-                <p className="text-base text-foreground font-semibold mt-1">Jana AI organizes them.</p>
-                <p className="text-base text-foreground font-semibold mt-1">Local professionals deliver them.</p>
+                <p className="text-lg text-foreground font-semibold">JanaOne brings services together.</p>
+                <p className="text-lg text-foreground font-semibold mt-1">Jana AI organizes them.</p>
+                <p className="text-lg text-foreground font-semibold mt-1">Local professionals deliver them.</p>
               </div>
             </div>
 
-            <p className="mt-8 text-xl font-bold text-[#08d6d6] tracking-wide">
+            <p className="mt-8 text-xl font-bold text-[#08d6d6] tracking-wide font-display">
               From need to case. From case to coordination. From coordination to outcome.
             </p>
           </div>

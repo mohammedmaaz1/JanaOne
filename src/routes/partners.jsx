@@ -198,7 +198,7 @@ function PartnersPage() {
         <div className="container-x relative">
           <div className="max-w-4xl">
             {/* Tag badge */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary shadow-glow mb-8 animate-pulse">
+            <div className="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-primary shadow-glow mb-8 animate-pulse font-display">
               <span className="h-2 w-2 rounded-full bg-[#08d6d6]" />
               Building the JanaOne Ecosystem Together
             </div>
@@ -213,14 +213,14 @@ function PartnersPage() {
             </p>
 
             <div className="mt-8 p-6 rounded-2xl border border-border bg-[#111215]/60 max-w-2xl">
-              <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-3">The platform brings together:</p>
+              <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-3 font-display">The platform brings together:</p>
               <div className="grid gap-2 grid-cols-2 sm:grid-cols-3">
                 {[
                   "cities", "employers", "transportation providers", "local businesses", 
                   "workforce organizations", "healthcare providers", "educational institutions", 
                   "technology companies", "service professionals", "community organizations"
                 ].map((item, idx) => (
-                  <div key={idx} className="flex items-center gap-2 text-sm text-foreground">
+                  <div key={idx} className="flex items-center gap-2 text-base text-foreground">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#08d6d6]" />
                     <span>{item}</span>
                   </div>
@@ -228,11 +228,11 @@ function PartnersPage() {
               </div>
             </div>
 
-            <p className="mt-6 text-sm leading-relaxed text-ink-soft max-w-2xl">
+            <p className="mt-6 text-base leading-relaxed text-ink-soft max-w-2xl">
               JanaOne helps these stakeholders work together through AI-powered coordination, recurring service programs, and local operational infrastructure.
             </p>
 
-            <p className="mt-4 text-base font-bold text-[#08d6d6]">
+            <p className="mt-4 text-lg font-bold text-[#08d6d6] font-display">
               The goal is simple: Build smarter, more connected, and more efficient local communities.
             </p>
 
@@ -254,14 +254,14 @@ function PartnersPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">The Isolation Gap</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">The Isolation Gap</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 Why Partner With JanaOne?
               </h2>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 Today, most community services operate in isolation. Transportation, workforce access, local commerce, healthcare support, home services, and community programs are fragmented across disconnected systems.
               </p>
-              <p className="mt-4 text-sm font-semibold text-[#08d6d6] border-l-2 border-[#08d6d6] pl-4 italic">
+              <p className="mt-4 text-base font-semibold text-[#08d6d6] border-l-2 border-[#08d6d6] pl-4 italic">
                 JanaOne creates a connected ecosystem where organizations, providers, and communities can coordinate services together.
               </p>
             </div>
@@ -271,7 +271,7 @@ function PartnersPage() {
                 <div className="absolute top-0 right-0 p-4 opacity-5">
                   <AlertTriangle className="h-24 w-24" />
                 </div>
-                <p className="text-xs font-bold uppercase tracking-wider text-red-400 mb-4">This isolation creates:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-red-400 mb-4 font-display">This isolation creates:</p>
                 <ul className="space-y-3">
                   {[
                     "operational inefficiency",
@@ -282,7 +282,7 @@ function PartnersPage() {
                     "poor coordination",
                     "inconsistent service experience"
                   ].map((p, idx) => (
-                    <li key={idx} className="flex items-start gap-2 text-sm text-foreground">
+                    <li key={idx} className="flex items-start gap-2 text-base text-foreground">
                       <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-red-400" />
                       <span>{p}</span>
                     </li>
@@ -298,11 +298,11 @@ function PartnersPage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">AI-Powered Community Infrastructure</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">AI-Powered Community Infrastructure</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               The JanaOne Partnership Model
             </h2>
-            <p className="mt-3 text-sm text-ink-soft">
+            <p className="mt-3 text-base text-ink-soft">
               JanaOne combines four core dimensions to drive local operational harmony.
             </p>
           </div>
@@ -328,8 +328,8 @@ function PartnersPage() {
             ].map((m, idx) => (
               <div key={idx} className="p-6 rounded-3xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all flex flex-col justify-between">
                 <div>
-                  <h4 className="text-base font-bold text-[#08d6d6]">{m.title}</h4>
-                  <p className="mt-3 text-sm leading-relaxed text-ink-soft">{m.desc}</p>
+                  <h4 className="text-xl font-bold text-[#08d6d6] font-display">{m.title}</h4>
+                  <p className="mt-3 text-base leading-relaxed text-ink-soft">{m.desc}</p>
                 </div>
               </div>
             ))}
@@ -341,11 +341,11 @@ function PartnersPage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Collaborations</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Collaborations</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               Partnership Opportunities
             </h2>
-            <p className="mt-4 text-sm text-ink-soft">
+            <p className="mt-4 text-base text-ink-soft">
               Explore tailored integration patterns across seven core community sectors.
             </p>
           </div>
@@ -358,7 +358,7 @@ function PartnersPage() {
                 <button
                   key={key}
                   onClick={() => setActiveTab(key)}
-                  className={`flex items-center gap-2 px-4 py-2.5 rounded-full text-xs font-bold uppercase tracking-wider border transition-all ${
+                  className={`flex items-center gap-2 px-4 py-2.5 rounded-full text-sm font-bold uppercase tracking-wider border transition-all ${
                     activeTab === key
                       ? "bg-primary border-primary text-primary-foreground shadow-glow"
                       : "bg-[#111215]/60 border-border text-ink-soft hover:text-foreground hover:bg-[#111215]"
@@ -378,15 +378,15 @@ function PartnersPage() {
                 <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-surface border border-border text-primary shadow-soft mb-6">
                   <active.icon className="h-6 w-6" />
                 </div>
-                <h3 className="text-2xl font-bold text-foreground mb-4">{active.title}</h3>
-                <p className="text-sm leading-relaxed text-ink-soft mb-6">{active.subtitle}</p>
+                <h3 className="text-2xl font-bold text-foreground mb-4 font-display">{active.title}</h3>
+                <p className="text-base leading-relaxed text-ink-soft mb-6">{active.subtitle}</p>
 
                 {active.items && (
                   <div className="space-y-3">
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6]">Coordinated areas:</p>
+                    <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] font-display">Coordinated areas:</p>
                     <div className="grid gap-2 sm:grid-cols-2">
                       {active.items.map((item, idx) => (
-                        <div key={idx} className="flex items-center gap-2 text-sm text-foreground">
+                        <div key={idx} className="flex items-center gap-2 text-base text-foreground">
                           <CheckCircle2 className="h-4 w-4 text-[#08d6d6] shrink-0" />
                           <span>{item}</span>
                         </div>
@@ -399,12 +399,12 @@ function PartnersPage() {
               <div className="lg:w-1/2 space-y-6 w-full">
                 {active.collabs && (
                   <div className="p-5 rounded-2xl bg-surface border border-border">
-                    <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-3">
+                    <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-3 font-display">
                       {active.collabLabel || "Opportunities"}
                     </p>
                     <ul className="space-y-2">
                       {active.collabs.map((collab, idx) => (
-                        <li key={idx} className="flex items-start gap-2.5 text-sm text-foreground">
+                        <li key={idx} className="flex items-start gap-2.5 text-base text-foreground">
                           <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-primary" />
                           <span>{collab}</span>
                         </li>
@@ -415,12 +415,12 @@ function PartnersPage() {
 
                 {active.benefits && (
                   <div className="p-5 rounded-2xl bg-surface border border-border">
-                    <p className="text-xs font-bold uppercase tracking-wider text-primary mb-3">
+                    <p className="text-sm font-bold uppercase tracking-wider text-primary mb-3 font-display">
                       {active.benefitsLabel || "Benefits"}
                     </p>
                     <ul className="space-y-2">
                       {active.benefits.map((benefit, idx) => (
-                        <li key={idx} className="flex items-start gap-2.5 text-sm text-foreground">
+                        <li key={idx} className="flex items-start gap-2.5 text-base text-foreground">
                           <CheckCircle2 className="h-4 w-4 text-primary shrink-0 mt-0.5" />
                           <span>{benefit}</span>
                         </li>
@@ -439,21 +439,21 @@ function PartnersPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-7">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Shared Hub</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Shared Hub</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 JanaOne Centers
               </h2>
-              <p className="mt-2 text-lg text-primary font-medium">
+              <p className="mt-2 text-lg text-primary font-medium font-display">
                 A Shared Community Operations Hub
               </p>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 JanaOne Centers provide a physical coordination layer for local ecosystem operations. The center creates local trust, visibility, and operational coordination.
               </p>
             </div>
 
             <div className="lg:col-span-5">
               <div className="p-6 rounded-3xl border border-border bg-[#111215]/60">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-4">Depending on the city and programs, the center may support:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-4 font-display">Depending on the city and programs, the center may support:</p>
                 <ul className="space-y-3">
                   {[
                     "mobility coordination",
@@ -466,7 +466,7 @@ function PartnersPage() {
                     "charging infrastructure",
                     "refreshments and waiting areas"
                   ].map((item, idx) => (
-                    <li key={idx} className="flex items-center gap-2 text-sm text-foreground">
+                    <li key={idx} className="flex items-center gap-2 text-base text-foreground">
                       <span className="h-1.5 w-1.5 rounded-full bg-primary" />
                       <span>{item}</span>
                     </li>
@@ -483,23 +483,23 @@ function PartnersPage() {
         <div className="container-x">
           <div className="grid gap-12 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6 lg:order-2">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Intelligence System</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Intelligence System</span>
               <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
                 Powered by Jana AI
               </h2>
-              <p className="mt-2 text-lg text-primary font-medium">
+              <p className="mt-2 text-lg text-primary font-medium font-display">
                 The Intelligence Behind the Ecosystem
               </p>
-              <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+              <p className="mt-4 text-base leading-relaxed text-ink-soft">
                 Jana AI powers community logistics behind the scenes, ensuring coordination flows operate seamlessly.
               </p>
               
               <div className="mt-6 p-5 rounded-2xl bg-surface border border-border">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-2">The Platform Philosophy</p>
-                <p className="text-lg font-bold text-foreground">
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-2 font-display">The Platform Philosophy</p>
+                <p className="text-lg font-bold text-foreground font-display">
                   AI when you want it. Human support when you need it.
                 </p>
-                <p className="mt-2 text-sm text-ink-soft">
+                <p className="mt-2 text-base text-ink-soft">
                   JanaOne combines intelligent automation with local human coordination.
                 </p>
               </div>
@@ -507,7 +507,7 @@ function PartnersPage() {
 
             <div className="lg:col-span-6 lg:order-1">
               <div className="p-6 rounded-3xl border border-border bg-[#111215]/80">
-                <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-4">Jana AI helps partners coordinate:</p>
+                <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-4 font-display">Jana AI helps partners coordinate:</p>
                 <div className="grid gap-3 sm:grid-cols-2">
                   {[
                     "service requests",
@@ -521,7 +521,7 @@ function PartnersPage() {
                     "follow-up",
                     "operational visibility"
                   ].map((item, idx) => (
-                    <div key={idx} className="flex items-center gap-2.5 text-sm text-foreground">
+                    <div key={idx} className="flex items-center gap-2.5 text-base text-foreground">
                       <span className="h-1.5 w-1.5 rounded-full bg-[#08d6d6]" />
                       <span>{item}</span>
                     </div>
@@ -537,20 +537,20 @@ function PartnersPage() {
       <section className="bg-background py-24 border-b border-border">
         <div className="container-x">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-bold uppercase tracking-widest text-[#08d6d6]">Sustainability</span>
+            <span className="text-sm font-bold uppercase tracking-widest text-[#08d6d6] font-display">Sustainability</span>
             <h2 className="mt-3 font-display text-4xl font-bold tracking-tight text-foreground">
               Community Impact
             </h2>
-            <p className="mt-2 text-lg text-primary font-medium">
+            <p className="mt-2 text-lg text-primary font-medium font-display">
               Building Sustainable Local Infrastructure
             </p>
-            <p className="mt-4 text-sm leading-relaxed text-ink-soft">
+            <p className="mt-4 text-base leading-relaxed text-ink-soft">
               The platform is designed to help communities benefit from AI while keeping people, local businesses, and service professionals at the center of the ecosystem.
             </p>
           </div>
 
           <div className="p-6 rounded-3xl border border-border bg-[#111215]/60">
-            <p className="text-xs font-bold uppercase tracking-wider text-[#08d6d6] mb-6">JanaOne partnerships help communities:</p>
+            <p className="text-sm font-bold uppercase tracking-wider text-[#08d6d6] mb-6 font-display">JanaOne partnerships help communities:</p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {[
                 "reduce operational waste",
@@ -561,7 +561,7 @@ function PartnersPage() {
                 "organize recurring community programs",
                 "create more connected local ecosystems"
               ].map((item, idx) => (
-                <div key={idx} className="p-4 rounded-2xl bg-surface border border-border text-sm text-foreground">
+                <div key={idx} className="p-4 rounded-2xl bg-surface border border-border text-base text-foreground">
                   <CheckCircle2 className="h-4 w-4 text-[#08d6d6] mb-3" />
                   <span>{item}</span>
                 </div>
@@ -576,7 +576,7 @@ function PartnersPage() {
         <div className="absolute inset-0 grid-bg opacity-20" />
         <div className="container-x relative">
           <div className="mx-auto max-w-3xl text-center">
-            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur">
+            <span className="inline-flex rounded-full border border-border bg-card/80 px-4 py-1.5 text-sm font-bold uppercase tracking-widest text-[#08d6d6] backdrop-blur font-display">
               Partner With JanaOne
             </span>
             <h2 className="mt-6 font-display text-4xl font-extrabold leading-tight md:text-5xl">
@@ -584,8 +584,8 @@ function PartnersPage() {
             </h2>
             
             <div className="mt-8 max-w-xl mx-auto p-6 rounded-2xl border border-border bg-[#111215]/80 text-left">
-              <p className="text-xs font-bold uppercase tracking-wider text-ink-soft mb-3">JanaOne is building:</p>
-              <ul className="space-y-2 text-sm">
+              <p className="text-sm font-bold uppercase tracking-wider text-ink-soft mb-3 font-display">JanaOne is building:</p>
+              <ul className="space-y-2 text-base">
                 {[
                   "connected communities",
                   "AI-powered coordination systems",
@@ -602,7 +602,7 @@ function PartnersPage() {
               </ul>
             </div>
 
-            <p className="mt-8 text-lg font-bold text-[#08d6d6]">
+            <p className="mt-8 text-lg font-bold text-[#08d6d6] font-display">
               AI-powered. Community-driven. Locally coordinated.
             </p>
 

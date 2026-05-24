@@ -45,7 +45,7 @@ function HomePage() {
           {/* Left Column */}
           <div className="lg:col-span-6 flex flex-col justify-center">
             {/* Active Badge */}
-            <div className="w-fit inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary shadow-glow mb-8">
+            <div className="w-fit inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-primary shadow-glow mb-8">
               <span className="h-2 w-2 rounded-full bg-primary animate-pulse" />
               Community AI Platform
             </div>
@@ -55,30 +55,30 @@ function HomePage() {
               <span className="block mt-2 text-gradient">Seamlessly Connected.</span>
             </h1>
 
-            <p className="mt-6 text-base font-semibold leading-relaxed text-foreground md:text-lg">
+            <p className="mt-6 text-lg font-bold leading-relaxed text-foreground md:text-xl">
               People, services, and communities intelligently connected through People-First AI infrastructure.
             </p>
 
             <div className="mt-8 space-y-4">
-              <p className="text-sm font-semibold tracking-wider text-ink-soft uppercase">
+              <p className="text-sm font-bold tracking-wider text-ink-soft uppercase">
                 JanaOne brings them together to build:
               </p>
-              <ul className="grid gap-4 text-sm text-ink-soft font-bold">
+              <ul className="grid gap-4 text-base text-ink-soft font-bold">
                 {[
                   { title: "Connected People", desc: "Empowered individuals and stronger communities." },
                   { title: "Connected Services", desc: "Intelligent coordination across everyday essential services." },
                   { title: "Connected Opportunities", desc: "More productivity, ownership, and economic growth for all." },
                 ].map((item, idx) => (
                   <li key={idx} className="flex gap-2">
-                    <span className="h-2 w-2 rounded-full bg-primary shrink-0 mt-2" />
+                    <span className="h-2 w-2 rounded-full bg-primary shrink-0 mt-2.5" />
                     <div>
-                      <span className="text-foreground font-extrabold block">{item.title}</span>
-                      <span className="text-xs font-semibold text-ink-soft">{item.desc}</span>
+                      <span className="text-foreground font-extrabold block text-lg">{item.title}</span>
+                      <span className="text-sm font-semibold text-ink-soft">{item.desc}</span>
                     </div>
                   </li>
                 ))}
               </ul>
-              <div className="flex flex-wrap gap-4 mt-6 pt-4 border-t border-border/40 text-xs font-bold text-primary uppercase tracking-widest">
+              <div className="flex flex-wrap gap-4 mt-6 pt-4 border-t border-border/40 text-sm font-bold text-primary uppercase tracking-widest">
                 <span>AI Handles Complexity</span>
                 <span className="text-border/40">•</span>
                 <span>Humans Provide Care</span>
@@ -91,20 +91,20 @@ function HomePage() {
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
                 to="/sectors"
-                className="rounded-full bg-primary px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-primary-foreground shadow-glow transition-transform hover:-translate-y-0.5 hover:opacity-90 flex items-center gap-1.5"
+                className="rounded-full bg-primary px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-primary-foreground shadow-glow transition-transform hover:-translate-y-0.5 hover:opacity-90 flex items-center gap-1.5"
               >
                 Explore the Ecosystem
                 <ArrowRight className="h-3.5 w-3.5" />
               </Link>
               <Link
                 to="/stakeholders"
-                className="rounded-full border border-border bg-card/45 backdrop-blur px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-foreground transition-transform hover:-translate-y-0.5 hover:bg-surface"
+                className="rounded-full border border-border bg-card/45 backdrop-blur px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-foreground transition-transform hover:-translate-y-0.5 hover:bg-surface"
               >
                 Become a Stakeholder
               </Link>
               <Link
                 to="/franchise"
-                className="rounded-full border border-border bg-card/45 backdrop-blur px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-foreground transition-transform hover:-translate-y-0.5 hover:bg-surface"
+                className="rounded-full border border-border bg-card/45 backdrop-blur px-6 py-3.5 text-sm font-bold uppercase tracking-wider text-foreground transition-transform hover:-translate-y-0.5 hover:bg-surface"
               >
                 Launch a Local Franchise
               </Link>
@@ -130,17 +130,17 @@ function HomePage() {
         <div className="container-x grid gap-16 lg:grid-cols-12 lg:items-center">
           {/* Left Column - Copy and Bullet details matching image0 */}
           <div className="lg:col-span-7 flex flex-col justify-center">
-            <div className="w-fit inline-flex items-center gap-2 rounded-full border border-destructive/20 bg-destructive/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#f65c5c] mb-6">
+            <div className="w-fit inline-flex items-center gap-2 rounded-full border border-destructive/20 bg-destructive/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-[#f65c5c] mb-6">
               <AlertTriangle className="h-3.5 w-3.5" />
               Fragmented Systems
             </div>
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               Modern Life Is Fragmented
             </h2>
-            <p className="mt-6 text-base font-bold text-foreground">
+            <p className="mt-6 text-lg font-bold text-foreground">
               Too many apps. Too many steps. Too much time lost. It shouldn't be this hard.
             </p>
-            <p className="mt-2 text-sm text-ink-soft leading-relaxed">
+            <p className="mt-2 text-base text-ink-soft leading-relaxed">
               Today, everyday life is divided into dozens of disconnected platforms, causing friction for both individuals and local communities:
             </p>
 
@@ -157,14 +157,14 @@ function HomePage() {
                 <div key={idx} className="flex gap-2">
                   <span className="text-destructive font-bold text-sm mt-0.5">✕</span>
                   <div>
-                    <span className="text-sm font-extrabold text-foreground block">{item.title}</span>
-                    <span className="text-xs font-semibold text-ink-soft">{item.desc}</span>
+                    <span className="text-base font-extrabold text-foreground block">{item.title}</span>
+                    <span className="text-sm font-semibold text-ink-soft">{item.desc}</span>
                   </div>
                 </div>
               ))}
             </div>
 
-            <div className="mt-8 pt-6 border-t border-border/40 flex flex-wrap gap-6 text-xs font-semibold text-ink-soft uppercase">
+            <div className="mt-8 pt-6 border-t border-border/40 flex flex-wrap gap-6 text-sm font-semibold text-ink-soft uppercase">
               <div className="flex items-center gap-2">
                 <span className="h-1.5 w-1.5 rounded-full bg-[#f65c5c]" />
                 <span>Underutilized Local Assets</span>
@@ -196,7 +196,7 @@ function HomePage() {
           <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl max-w-4xl mx-auto">
             One Connected Ecosystem for Everyday Life
           </h2>
-          <p className="mt-4 text-base text-ink-soft max-w-2xl mx-auto">
+          <p className="mt-4 text-lg text-ink-soft max-w-2xl mx-auto">
             JanaOne transforms disconnected services into coordinated outcomes.
           </p>
 
@@ -214,14 +214,14 @@ function HomePage() {
                   <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-surface border border-border text-primary">
                     <ecosystem.icon className="h-5 w-5" />
                   </div>
-                  <h3 className="mt-6 text-base font-bold text-foreground">{ecosystem.title}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-ink-soft">{ecosystem.desc}</p>
+                  <h3 className="mt-6 text-xl font-bold text-foreground font-display">{ecosystem.title}</h3>
+                  <p className="mt-3 text-base leading-relaxed text-ink-soft">{ecosystem.desc}</p>
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="mt-12 text-sm font-bold text-foreground tracking-wide uppercase italic">
+          <div className="mt-12 text-base font-bold text-foreground tracking-wide uppercase italic font-display">
             "JanaOne is not just a services platform. It is community operating infrastructure."
           </div>
         </div>
@@ -231,14 +231,14 @@ function HomePage() {
       <section className="bg-background py-20 border-b border-border">
         <div className="container-x">
           <div className="text-center max-w-3xl mx-auto mb-16">
-            <div className="w-fit mx-auto inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary shadow-glow mb-6">
+            <div className="w-fit mx-auto inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-primary shadow-glow mb-6">
               <Cpu className="h-3.5 w-3.5 animate-pulse" />
               Intelligence Layer
             </div>
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               The Intelligence Behind the Ecosystem
             </h2>
-            <p className="mt-4 text-base text-ink-soft leading-relaxed">
+            <p className="mt-4 text-lg text-ink-soft leading-relaxed">
               Powered by Jana AI — a People-First AI orchestration platform designed to coordinate real-world services and outcomes.
             </p>
           </div>
@@ -253,13 +253,13 @@ function HomePage() {
               { title: "Community Operations Infrastructure", desc: "Combines AI with physical infrastructure, workforce participation, and local operations." },
             ].map((capability, idx) => (
               <div key={idx} className="p-6 rounded-3xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all">
-                <h3 className="text-base font-bold text-foreground">{capability.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink-soft">{capability.desc}</p>
+                <h3 className="text-xl font-bold text-foreground font-display">{capability.title}</h3>
+                <p className="mt-3 text-base leading-relaxed text-ink-soft">{capability.desc}</p>
               </div>
             ))}
           </div>
 
-          <div className="mt-12 text-center text-sm font-bold text-foreground italic">
+          <div className="mt-12 text-center text-base font-bold text-foreground italic font-display">
             "AI should not replace communities. It should strengthen them."
           </div>
         </div>
@@ -269,17 +269,17 @@ function HomePage() {
       <section className="bg-background py-20 border-b border-border">
         <div className="container-x">
           <div className="text-center max-w-4xl mx-auto mb-16 flex flex-col items-center">
-            <div className="w-fit inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary mb-6">
+            <div className="w-fit inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-sm font-semibold uppercase tracking-wider text-primary mb-6">
               <Shield className="h-3.5 w-3.5" />
               Empowering Human Agency
             </div>
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               AI Built Around Human Participation
             </h2>
-            <p className="mt-6 text-base leading-relaxed text-ink-soft max-w-3xl">
+            <p className="mt-6 text-lg leading-relaxed text-ink-soft max-w-3xl">
               Most AI systems are being designed to reduce human involvement. JanaOne takes a different approach. People-First AI means automation that supports workers, AI that coordinates instead of replacing, local economic participation, community ownership models, trusted human assistance, and workforce enablement through technology.
             </p>
-            <p className="mt-4 text-base font-bold leading-relaxed text-foreground italic">
+            <p className="mt-4 text-lg font-bold leading-relaxed text-foreground italic font-display">
               "The goal is not fewer people. The goal is better organized human life."
             </p>
           </div>
@@ -295,8 +295,8 @@ function HomePage() {
                   <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-surface border border-border text-primary group-hover:scale-105 transition-transform duration-300">
                     <item.icon className="h-5 w-5" />
                   </div>
-                  <h3 className="mt-6 text-lg font-bold text-foreground">{item.title}</h3>
-                  <p className="mt-3 text-sm leading-relaxed text-ink-soft">{item.desc}</p>
+                  <h3 className="mt-6 text-xl font-bold text-foreground font-display">{item.title}</h3>
+                  <p className="mt-3 text-base leading-relaxed text-ink-soft">{item.desc}</p>
                 </div>
               </div>
             ))}
@@ -311,7 +311,7 @@ function HomePage() {
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               Connected Sectors. Unified Experience.
             </h2>
-            <p className="mt-4 text-base text-ink-soft">
+            <p className="mt-4 text-lg text-ink-soft">
               Explore the 8 sectors coordinate by the JanaOne community infrastructure.
             </p>
           </div>
@@ -329,15 +329,15 @@ function HomePage() {
             ].map((sector, idx) => (
               <div key={idx} className="p-6 rounded-3xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all flex flex-col justify-between group">
                 <div>
-                  <h3 className="text-lg font-bold text-primary group-hover:text-foreground transition-colors duration-300">
+                  <h3 className="text-xl font-bold text-primary group-hover:text-foreground transition-colors duration-300 font-display">
                     {sector.label}
                   </h3>
-                  <p className="mt-4 text-sm leading-relaxed text-ink-soft">{sector.desc}</p>
+                  <p className="mt-4 text-base leading-relaxed text-ink-soft">{sector.desc}</p>
                 </div>
                 <Link
                   to="/sectors"
                   hash={sector.id}
-                  className="mt-6 inline-flex items-center gap-1 text-xs font-bold uppercase tracking-wider text-foreground hover:text-primary transition-colors cursor-pointer"
+                  className="mt-6 inline-flex items-center gap-1 text-sm font-bold uppercase tracking-wider text-foreground hover:text-primary transition-colors cursor-pointer"
                 >
                   Explore Details
                   <ChevronRight className="h-3 w-3" />
@@ -355,7 +355,7 @@ function HomePage() {
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               Build the JanaOne Ecosystem Locally
             </h2>
-            <p className="mt-4 text-base text-ink-soft">
+            <p className="mt-4 text-lg text-ink-soft">
               JanaOne combines digital infrastructure with local operational partnerships.
             </p>
           </div>
@@ -363,8 +363,8 @@ function HomePage() {
           <div className="grid gap-8 md:grid-cols-3 max-w-5xl mx-auto">
             {/* Overview */}
             <div className="p-6 rounded-3xl border border-border bg-[#111215]/60">
-              <h3 className="text-xs font-bold uppercase tracking-widest text-primary mb-6">Ecosystem Operations</h3>
-              <ul className="space-y-4 text-sm text-ink-soft">
+              <h3 className="text-sm font-bold uppercase tracking-widest text-primary mb-6 font-display">Ecosystem Operations</h3>
+              <ul className="space-y-4 text-base text-ink-soft">
                 {[
                   "community-based operations hubs",
                   "local service professional networks",
@@ -383,8 +383,8 @@ function HomePage() {
 
             {/* Who Should Partner */}
             <div className="p-6 rounded-3xl border border-border bg-[#111215]/60">
-              <h3 className="text-xs font-bold uppercase tracking-widest text-primary mb-6">Who Should Partner</h3>
-              <ul className="space-y-4 text-sm text-ink-soft">
+              <h3 className="text-sm font-bold uppercase tracking-widest text-primary mb-6 font-display">Who Should Partner</h3>
+              <ul className="space-y-4 text-base text-ink-soft">
                 {[
                   "local operational entrepreneurs",
                   "existing service operators & clinics",
@@ -405,8 +405,8 @@ function HomePage() {
 
             {/* Revenue */}
             <div className="p-6 rounded-3xl border border-border bg-[#111215]/60">
-              <h3 className="text-xs font-bold uppercase tracking-widest text-primary mb-6">Revenue Opportunities</h3>
-              <ul className="space-y-4 text-sm text-ink-soft">
+              <h3 className="text-sm font-bold uppercase tracking-widest text-primary mb-6 font-display">Revenue Opportunities</h3>
+              <ul className="space-y-4 text-base text-ink-soft">
                 {[
                   "recurring monthly memberships",
                   "coordinated transportation programs",
@@ -424,7 +424,7 @@ function HomePage() {
             </div>
           </div>
 
-          <div className="mt-12 text-center text-sm font-bold text-foreground uppercase tracking-wide">
+          <div className="mt-12 text-center text-base font-bold text-foreground uppercase tracking-wide font-display">
             "Every city needs connected infrastructure for the AI era."
           </div>
         </div>
@@ -437,7 +437,7 @@ function HomePage() {
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               A Platform Built With People — Not Just For People
             </h2>
-            <p className="mt-4 text-base text-ink-soft font-semibold">
+            <p className="mt-4 text-lg text-ink-soft font-semibold">
               JanaOne is designed as a participation ecosystem.
             </p>
           </div>
@@ -452,14 +452,14 @@ function HomePage() {
             ].map((stakeholder, idx) => (
               <div key={idx} className="p-5 rounded-2xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all flex flex-col justify-between">
                 <div>
-                  <h4 className="text-sm font-bold text-primary">{stakeholder.label}</h4>
-                  <p className="mt-3 text-xs leading-relaxed text-ink-soft">{stakeholder.desc}</p>
+                  <h4 className="text-base font-bold text-primary font-display">{stakeholder.label}</h4>
+                  <p className="mt-3 text-sm leading-relaxed text-ink-soft">{stakeholder.desc}</p>
                 </div>
               </div>
             ))}
           </div>
 
-          <div className="mt-12 text-center text-sm font-bold text-foreground italic italic">
+          <div className="mt-12 text-center text-base font-bold text-foreground italic font-display">
             "The future AI economy should distribute opportunity — not centralize it."
           </div>
         </div>
@@ -472,10 +472,10 @@ function HomePage() {
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               JanaOne Centers
             </h2>
-            <p className="mt-4 text-base text-ink-soft">
+            <p className="mt-4 text-lg text-ink-soft">
               Physical community infrastructure that connects:
             </p>
-            <ul className="grid gap-3 sm:grid-cols-2 mt-6 text-sm text-ink-soft font-bold">
+            <ul className="grid gap-3 sm:grid-cols-2 mt-6 text-base text-ink-soft font-bold">
               {[
                 "mobility operations",
                 "customer support",
@@ -491,14 +491,14 @@ function HomePage() {
                 </li>
               ))}
             </ul>
-            <p className="mt-6 text-sm font-bold text-foreground italic border-l-2 border-primary pl-4">
+            <p className="mt-6 text-base font-bold text-foreground italic border-l-2 border-primary pl-4 font-display">
               "Digital platforms alone are not enough. Communities need real infrastructure."
             </p>
           </div>
 
           <div className="p-8 rounded-3xl border border-border bg-[#111215]/80">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-primary mb-6">Use Cases</h3>
-            <ul className="space-y-4 text-sm text-ink-soft">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-primary mb-6 font-display">Use Cases</h3>
+            <ul className="space-y-4 text-base text-ink-soft">
               {[
                 "commuter transportation & logistics hubs",
                 "local service coordination & call dispatch centers",
@@ -521,8 +521,8 @@ function HomePage() {
       <section className="bg-background py-20 border-b border-border">
         <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-center">
           <div className="order-2 lg:order-1 p-8 rounded-3xl border border-border bg-[#111215]/80">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-primary mb-6">Pilot Focus Areas</h3>
-            <ul className="space-y-4 text-sm text-ink-soft">
+            <h3 className="text-sm font-bold uppercase tracking-widest text-primary mb-6 font-display">Pilot Focus Areas</h3>
+            <ul className="space-y-4 text-base text-ink-soft">
               {[
                 "community mobility coordination networks",
                 "recurring student, elder, & workforce transport",
@@ -543,10 +543,10 @@ function HomePage() {
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               Starting Local. Built to Scale Globally.
             </h2>
-            <p className="mt-6 text-base leading-relaxed text-ink-soft">
+            <p className="mt-6 text-lg leading-relaxed text-ink-soft">
               JanaOne is designed to begin with local community pilots and scale through:
             </p>
-            <ul className="mt-4 space-y-2 text-sm text-ink-soft">
+            <ul className="mt-4 space-y-2 text-base text-ink-soft">
               {[
                 "Collaborative municipal & city partnerships",
                 "Local operations franchise deployment networks",
@@ -574,13 +574,13 @@ function HomePage() {
           <h2 className="font-display text-4xl font-extrabold leading-tight text-foreground md:text-6xl">
             Building Community Infrastructure for the <span className="text-gradient">AI Era</span>
           </h2>
-          <p className="mt-6 text-base leading-relaxed text-ink-soft md:text-lg">
+          <p className="mt-6 text-lg leading-relaxed text-ink-soft md:text-xl font-display">
             The future of AI should not leave communities behind.
           </p>
 
           <div className="mt-8 p-6 rounded-3xl border border-border bg-[#111215]/60 max-w-3xl mx-auto text-left">
-            <h4 className="text-xs font-bold uppercase tracking-widest text-primary mb-4 text-center">JanaOne Combines:</h4>
-            <div className="grid gap-3 sm:grid-cols-2 text-sm text-ink-soft font-semibold">
+            <h4 className="text-sm font-bold uppercase tracking-widest text-primary mb-4 text-center font-display">JanaOne Combines:</h4>
+            <div className="grid gap-3 sm:grid-cols-2 text-base text-ink-soft font-semibold">
               {[
                 "AI orchestration",
                 "workforce participation",
@@ -595,7 +595,7 @@ function HomePage() {
                 </div>
               ))}
             </div>
-            <p className="text-xs text-ink-soft text-center mt-6">
+            <p className="text-sm text-ink-soft text-center mt-6">
               to create a more connected and sustainable future.
             </p>
           </div>
@@ -629,10 +629,10 @@ function HomePage() {
           </div>
 
           <div className="mt-16 text-center">
-            <span className="font-display text-xl font-bold tracking-tight text-foreground">
+            <span className="font-display text-2xl font-bold tracking-tight text-foreground">
               Jana<span className="text-primary">One</span>
             </span>
-            <p className="text-xs uppercase tracking-widest text-ink-soft font-bold mt-2">
+            <p className="text-sm uppercase tracking-widest text-ink-soft font-bold mt-2">
               The Community AI Platform for Everyday Life
             </p>
           </div>

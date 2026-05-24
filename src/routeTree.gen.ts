@@ -17,6 +17,7 @@ import { Route as PeopleFirstAiRouteImport } from './routes/people-first-ai'
 import { Route as PartnersRouteImport } from './routes/partners'
 import { Route as JworkRouteImport } from './routes/jwork'
 import { Route as FranchiseRouteImport } from './routes/franchise'
+import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
 
 const StakeholdersRoute = StakeholdersRouteImport.update({
@@ -59,6 +60,11 @@ const FranchiseRoute = FranchiseRouteImport.update({
   path: '/franchise',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -67,6 +73,7 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/franchise': typeof FranchiseRoute
   '/jwork': typeof JworkRoute
   '/partners': typeof PartnersRoute
@@ -78,6 +85,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/franchise': typeof FranchiseRoute
   '/jwork': typeof JworkRoute
   '/partners': typeof PartnersRoute
@@ -90,6 +98,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
   '/franchise': typeof FranchiseRoute
   '/jwork': typeof JworkRoute
   '/partners': typeof PartnersRoute
@@ -103,6 +112,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/about'
     | '/franchise'
     | '/jwork'
     | '/partners'
@@ -114,6 +124,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/about'
     | '/franchise'
     | '/jwork'
     | '/partners'
@@ -125,6 +136,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/about'
     | '/franchise'
     | '/jwork'
     | '/partners'
@@ -137,6 +149,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
   FranchiseRoute: typeof FranchiseRoute
   JworkRoute: typeof JworkRoute
   PartnersRoute: typeof PartnersRoute
@@ -205,6 +218,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FranchiseRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -217,6 +237,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
   FranchiseRoute: FranchiseRoute,
   JworkRoute: JworkRoute,
   PartnersRoute: PartnersRoute,
@@ -230,7 +251,7 @@ export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
 
-import type { getRouter } from './router.jsx'
+import type { getRouter } from './router.tsx'
 import type { startInstance } from './start.ts'
 declare module '@tanstack/react-start' {
   interface Register {
