@@ -267,9 +267,8 @@ function HomePage() {
 
       {/* SECTION 4 — PEOPLE-FIRST AI */}
       <section className="bg-background py-20 border-b border-border">
-        <div className="container-x grid gap-16 lg:grid-cols-12 lg:items-center">
-          {/* Left Columns - Text content */}
-          <div className="lg:col-span-6 flex flex-col justify-center">
+        <div className="container-x">
+          <div className="text-center max-w-4xl mx-auto mb-16 flex flex-col items-center">
             <div className="w-fit inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-primary mb-6">
               <Shield className="h-3.5 w-3.5" />
               Empowering Human Agency
@@ -277,40 +276,30 @@ function HomePage() {
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               AI Built Around Human Participation
             </h2>
-            <p className="mt-6 text-base leading-relaxed text-ink-soft">
+            <p className="mt-6 text-base leading-relaxed text-ink-soft max-w-3xl">
               Most AI systems are being designed to reduce human involvement. JanaOne takes a different approach. People-First AI means automation that supports workers, AI that coordinates instead of replacing, local economic participation, community ownership models, trusted human assistance, and workforce enablement through technology.
             </p>
             <p className="mt-4 text-base font-bold leading-relaxed text-foreground italic">
               "The goal is not fewer people. The goal is better organized human life."
             </p>
-
-            <div className="mt-10 grid gap-6 sm:grid-cols-3">
-              {[
-                { title: "Work Less", desc: "Reduce wasted time, fragmented travel, repetitive coordination, and inefficient operations.", icon: Clock },
-                { title: "Earn More", desc: "Enable workforce participation, local ownership, recurring income programs, and ecosystem revenue sharing.", icon: Coins },
-                { title: "Live Better", desc: "Create connected communities with accessible mobility, services, and support systems.", icon: HeartPulse },
-              ].map((item, idx) => (
-                <div key={idx} className="p-4 rounded-2xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all">
-                  <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-surface border border-border text-primary">
-                    <item.icon className="h-5 w-5" />
-                  </div>
-                  <h4 className="mt-4 text-sm font-bold text-foreground">{item.title}</h4>
-                  <p className="mt-2 text-xs leading-relaxed text-ink-soft">{item.desc}</p>
-                </div>
-              ))}
-            </div>
           </div>
 
-          {/* Right Column - Second Image Embed */}
-          <div className="lg:col-span-6 flex justify-center relative">
-            <div className="absolute inset-0 bg-primary/5 blur-[80px] rounded-full pointer-events-none" />
-            <div className="relative rounded-3xl overflow-hidden border border-border bg-[#111215]/60 shadow-elevated p-2 group">
-              <img
-                src="/image1.jpeg"
-                alt="People-First AI Workflow Model"
-                className="rounded-2xl border border-border/40 w-full max-w-[500px] h-auto object-contain transition-transform duration-700 ease-out group-hover:scale-102"
-              />
-            </div>
+          <div className="grid gap-6 sm:grid-cols-3 max-w-5xl mx-auto">
+            {[
+              { title: "Work Less", desc: "Reduce wasted time, fragmented travel, repetitive coordination, and inefficient operations.", icon: Clock },
+              { title: "Earn More", desc: "Enable workforce participation, local ownership, recurring income programs, and ecosystem revenue sharing.", icon: Coins },
+              { title: "Live Better", desc: "Create connected communities with accessible mobility, services, and support systems.", icon: HeartPulse },
+            ].map((item, idx) => (
+              <div key={idx} className="p-6 rounded-3xl border border-border bg-[#111215]/60 hover:border-primary/20 transition-all flex flex-col justify-between group">
+                <div>
+                  <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-surface border border-border text-primary group-hover:scale-105 transition-transform duration-300">
+                    <item.icon className="h-5 w-5" />
+                  </div>
+                  <h3 className="mt-6 text-lg font-bold text-foreground">{item.title}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-ink-soft">{item.desc}</p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
