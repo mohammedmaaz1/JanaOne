@@ -52,35 +52,39 @@ function HomePage() {
 
             <h1 className="font-display text-4xl font-extrabold leading-[1.05] tracking-tight text-foreground md:text-6xl lg:text-7xl">
               Everyday Life.
-              <span className="block mt-2 text-gradient">Organized Seamlessly.</span>
+              <span className="block mt-2 text-gradient">Seamlessly Connected.</span>
             </h1>
 
             <p className="mt-6 text-base font-semibold leading-relaxed text-foreground md:text-lg">
-              JanaOne combines AI orchestration, local community infrastructure, and trusted human support to organize mobility, home services, healthcare, workforce services, and everyday life — through one connected ecosystem.
+              People, services, and communities intelligently connected through People-First AI infrastructure.
             </p>
 
             <div className="mt-8 space-y-4">
               <p className="text-sm font-semibold tracking-wider text-ink-soft uppercase">
-                Modern life is fragmented. Transportation, healthcare, home services, work, government processes, and local support systems operate separately. JanaOne brings them together through:
+                JanaOne brings them together to build:
               </p>
-              <ul className="grid gap-3 sm:grid-cols-2 text-sm text-ink-soft font-bold">
+              <ul className="grid gap-4 text-sm text-ink-soft font-bold">
                 {[
-                  "AI-powered coordination",
-                  "local community centers",
-                  "trusted service ecosystems",
-                  "recurring programs",
-                  "workforce participation",
-                  "People-First AI infrastructure",
+                  { title: "Connected People", desc: "Empowered individuals and stronger communities." },
+                  { title: "Connected Services", desc: "Intelligent coordination across everyday essential services." },
+                  { title: "Connected Opportunities", desc: "More productivity, ownership, and economic growth for all." },
                 ].map((item, idx) => (
-                  <li key={idx} className="flex items-center gap-2">
-                    <span className="h-1.5 w-1.5 rounded-full bg-primary shrink-0" />
-                    {item}
+                  <li key={idx} className="flex gap-2">
+                    <span className="h-2 w-2 rounded-full bg-primary shrink-0 mt-2" />
+                    <div>
+                      <span className="text-foreground font-extrabold block">{item.title}</span>
+                      <span className="text-xs font-semibold text-ink-soft">{item.desc}</span>
+                    </div>
                   </li>
                 ))}
               </ul>
-              <p className="text-sm font-semibold italic text-primary mt-2">
-                "So people spend less time managing services — and more time living."
-              </p>
+              <div className="flex flex-wrap gap-4 mt-6 pt-4 border-t border-border/40 text-xs font-bold text-primary uppercase tracking-widest">
+                <span>AI Handles Complexity</span>
+                <span className="text-border/40">•</span>
+                <span>Humans Provide Care</span>
+                <span className="text-border/40">•</span>
+                <span>Better Outcomes for Everyone</span>
+              </div>
             </div>
 
             {/* CTAs */}
@@ -112,8 +116,8 @@ function HomePage() {
             <div className="absolute inset-0 bg-primary/5 blur-[80px] rounded-full pointer-events-none" />
             <div className="relative rounded-3xl overflow-hidden border border-border bg-[#111215]/60 shadow-elevated p-2 group">
               <img
-                src="/image0.jpeg"
-                alt="JanaOne Platform Mockup"
+                src="/image1.jpeg"
+                alt="Everyday Life. Seamlessly Connected."
                 className="rounded-2xl border border-border/40 w-full max-w-[500px] h-auto object-contain transition-transform duration-700 ease-out group-hover:scale-102"
               />
             </div>
@@ -123,43 +127,65 @@ function HomePage() {
 
       {/* SECTION 1 — THE PROBLEM */}
       <section className="bg-background py-20 border-b border-border">
-        <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-center">
-          <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-destructive/20 bg-destructive/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#f65c5c] mb-6">
+        <div className="container-x grid gap-16 lg:grid-cols-12 lg:items-center">
+          {/* Left Column - Copy and Bullet details matching image0 */}
+          <div className="lg:col-span-7 flex flex-col justify-center">
+            <div className="w-fit inline-flex items-center gap-2 rounded-full border border-destructive/20 bg-destructive/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-[#f65c5c] mb-6">
               <AlertTriangle className="h-3.5 w-3.5" />
               Fragmented Systems
             </div>
             <h2 className="font-display text-3xl font-extrabold leading-tight text-foreground md:text-5xl">
               Modern Life Is Fragmented
             </h2>
-            <p className="mt-6 text-base leading-relaxed text-ink-soft">
-              People today themselves manage dozens of disconnected systems: transportation apps, service providers, healthcare appointments, deliveries, recurring expenses, workforce coordination, government services, and local commerce.
+            <p className="mt-6 text-base font-bold text-foreground">
+              Too many apps. Too many steps. Too much time lost. It shouldn't be this hard.
             </p>
-            <p className="mt-4 text-base leading-relaxed text-ink-soft font-semibold">
-              AI is automating industries rapidly, but most communities still lack connected infrastructure that benefits people locally.
+            <p className="mt-2 text-sm text-ink-soft leading-relaxed">
+              Today, everyday life is divided into dozens of disconnected platforms, causing friction for both individuals and local communities:
             </p>
-            <p className="mt-6 text-sm font-bold text-foreground italic border-l-2 border-[#f65c5c] pl-4">
-              "The future cannot be built only around automation. It must be built around people."
-            </p>
+
+            <div className="grid gap-4 sm:grid-cols-2 mt-8">
+              {[
+                { title: "Traffic & Transport", desc: "Unpredictable and stressful." },
+                { title: "Healthcare", desc: "Long waits and complicated processes." },
+                { title: "Work & Admin", desc: "Endless tasks and paperwork." },
+                { title: "Bills & Payments", desc: "Different due dates, different platforms." },
+                { title: "Schedules & Appointments", desc: "Hard to manage. Easy to miss." },
+                { title: "Home Services", desc: "Hard to find. Hard to trust." },
+                { title: "Groceries & Essentials", desc: "Multiple stops, limited time." },
+              ].map((item, idx) => (
+                <div key={idx} className="flex gap-2">
+                  <span className="text-destructive font-bold text-sm mt-0.5">✕</span>
+                  <div>
+                    <span className="text-sm font-extrabold text-foreground block">{item.title}</span>
+                    <span className="text-xs font-semibold text-ink-soft">{item.desc}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 pt-6 border-t border-border/40 flex flex-wrap gap-6 text-xs font-semibold text-ink-soft uppercase">
+              <div className="flex items-center gap-2">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#f65c5c]" />
+                <span>Underutilized Local Assets</span>
+              </div>
+              <div className="flex items-center gap-2">
+                <span className="h-1.5 w-1.5 rounded-full bg-[#f65c5c]" />
+                <span>Centralized Monopolies</span>
+              </div>
+            </div>
           </div>
 
-          <div className="p-8 rounded-3xl border border-border bg-[#111215]/80 relative overflow-hidden">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-[#f65c5c] mb-6">Without Community-Centered Systems:</h3>
-            <ul className="space-y-4 text-sm text-ink-soft">
-              {[
-                "workers are displaced by centralized software apps",
-                "local businesses struggle to compete against monopolies",
-                "transportation becomes highly inefficient and costly",
-                "families pay more for disconnected service layers",
-                "vital support services remain structurally fragmented",
-                "communities lose localized economic circulation",
-              ].map((point, idx) => (
-                <li key={idx} className="flex gap-3">
-                  <span className="text-destructive font-bold">✕</span>
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
+          {/* Right Column - Image Embed */}
+          <div className="lg:col-span-5 flex justify-center relative">
+            <div className="absolute inset-0 bg-primary/5 blur-[80px] rounded-full pointer-events-none" />
+            <div className="relative rounded-3xl overflow-hidden border border-border bg-[#111215]/60 shadow-elevated p-2 group">
+              <img
+                src="/image0.jpeg"
+                alt="Modern Life is Fragmented"
+                className="rounded-2xl border border-border/40 w-full max-w-[500px] h-auto object-contain transition-transform duration-700 ease-out group-hover:scale-102"
+              />
+            </div>
           </div>
         </div>
       </section>
